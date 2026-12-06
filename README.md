@@ -9,7 +9,14 @@
 - `scripts/update.mjs` … 公式サイトを読み、Claude で予定を抜き出して `events.json` を更新
 - `.github/workflows/update.yml` … 毎朝6時(日本時間)に `update.mjs` を自動実行
 
-## 公開の手順(初回だけ)
+## 予定の更新(現在の運用)
+APIキーは使わず、Claude に「予定を更新して」と頼んで手動で更新する(手順は `CLAUDE.md`)。
+毎朝の自動更新(`update-schedule`)は無効にしてある。APIキーを使う運用に戻すときは、
+Secrets に `ANTHROPIC_API_KEY` を登録し、Actions タブでこのワークフローを有効にする。
+
+公開URL: https://15oreo.github.io/shutsuen-matome/
+
+## 公開の手順(初回だけ・実施済み)
 1. GitHub にリポジトリを作ってこのフォルダを push
 2. Settings → Secrets and variables → Actions に `ANTHROPIC_API_KEY` を登録
 3. Settings → Pages で「Deploy from a branch」「main」「/docs」を選ぶ
