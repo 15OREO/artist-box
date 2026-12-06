@@ -1,0 +1,18 @@
+{
+  "name": "shutsuen-matome",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "アーティストのライブ・テレビ出演情報をまとめて見るPWA",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}
