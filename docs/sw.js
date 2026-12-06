@@ -1,5 +1,5 @@
 // アプリ本体はキャッシュ優先、データはネットワーク優先(オフライン時はキャッシュ)
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
