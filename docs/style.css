@@ -47,6 +47,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
   -webkit-backdrop-filter: blur(12px);
 }
 .topbar h1 { margin: 0; font-size: 22px; letter-spacing: .02em; }
+.topbar .brand {
+  font-weight: 900; letter-spacing: .08em;
+  background: linear-gradient(90deg, #ff3434, #ff914d);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
 .updated { font-size: 11px; color: var(--sub); }
 
 main { max-width: 640px; margin: 0 auto; }

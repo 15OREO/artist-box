@@ -1,4 +1,4 @@
-// 出演まとめ PWA
+// ARTIST BOX(出演まとめ PWA)
 const TYPES = {
   live: "ライブ",
   tv: "テレビ",
@@ -14,7 +14,7 @@ const PALETTE = [
   "#e5484d", "#0b84f3", "#30a46c", "#d97706", "#8e4ec6", "#e93d82",
   "#3f4450", "#6b7f12", "#a0714f", "#12a594", "#3e63dd", "#f76b15",
 ];
-const TITLES = { calendar: "カレンダー", schedule: "スケジュール", artists: "アーティスト" };
+const VIEWS = ["calendar", "schedule", "artists"];
 
 const state = {
   artists: [],
@@ -370,8 +370,7 @@ document.addEventListener("click", (ev) => {
   } else if (t.matches("[data-view]")) {
     const v = t.dataset.view;
     document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b === t));
-    for (const name of Object.keys(TITLES)) $(`#view-${name}`).hidden = v !== name;
-    $("#view-title").textContent = TITLES[v];
+    for (const name of VIEWS) $(`#view-${name}`).hidden = v !== name;
     window.scrollTo(0, 0);
   } else if (t.matches("article.card")) {
     t.classList.toggle("open");

@@ -1,4 +1,4 @@
-# 出演まとめ(PWA)
+# ARTIST BOX(出演まとめ PWA)
 
 アーティスト公式サイトから、ライブ・テレビ・ラジオ・リリース・イベントの予定を集めて一覧で見るアプリ。
 
@@ -14,7 +14,7 @@ APIキーは使わず、Claude に「予定を更新して」と頼んで手動�
 毎朝の自動更新(`update-schedule`)は無効にしてある。APIキーを使う運用に戻すときは、
 Secrets に `ANTHROPIC_API_KEY` を登録し、Actions タブでこのワークフローを有効にする。
 
-公開URL: https://15oreo.github.io/shutsuen-matome/
+公開URL: https://15oreo.github.io/artist-box/
 
 ## 公開の手順(初回だけ・実施済み)
 1. GitHub にリポジトリを作ってこのフォルダを push

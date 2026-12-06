@@ -1,6 +1,6 @@
-# 出演まとめ — Claude向けメモ
+# ARTIST BOX(出演まとめ) — Claude向けメモ
 
-公開URL: https://15oreo.github.io/shutsuen-matome/ (GitHub Pages, main ブランチの `docs/`)
+公開URL: https://15oreo.github.io/artist-box/ (GitHub Pages, main ブランチの `docs/`)
 
 ## 予定の更新は手動(Claudeが行う)
 Claude APIキーは使わない方針。GitHub Actions の `update-schedule` は無効化済み(有効化しないこと)。
