@@ -1,6 +1,6 @@
 {
-  "name": "出演まとめ",
-  "short_name": "出演まとめ",
+  "name": "ARTIST BOX",
+  "short_name": "ARTIST BOX",
   "description": "アーティストのライブ・テレビ出演などをまとめて見るアプリ",
   "lang": "ja",
   "start_url": "./",
