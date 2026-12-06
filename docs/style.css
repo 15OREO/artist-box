@@ -144,7 +144,7 @@ main { max-width: 640px; margin: 0 auto; }
 
 .tabbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
-  display: grid; grid-template-columns: 1fr 1fr;
+  display: grid; grid-template-columns: repeat(3, 1fr);
   padding: 6px 0 calc(6px + var(--safe-b));
   background: color-mix(in srgb, var(--card) 92%, transparent);
   backdrop-filter: blur(12px);
@@ -157,3 +157,57 @@ main { max-width: 640px; margin: 0 auto; }
 }
 .tab svg { width: 24px; height: 24px; fill: currentColor; }
 .tab.active { color: var(--accent); }
+
+/* ---- アーティストの色 ---- */
+.dot {
+  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--artist, var(--sub)); margin-right: 5px; vertical-align: 1px; flex: none;
+}
+.artist-name { display: inline-flex; align-items: center; }
+.card { border-left: 4px solid var(--artist, var(--line)); }
+.artist-chip { display: inline-flex; align-items: center; color: var(--sub); }
+.artist-chip.on {
+  background: color-mix(in srgb, var(--artist) 14%, var(--card));
+  border-color: var(--artist); color: var(--text); font-weight: 600;
+}
+.artist-chip:not(.on) .dot { background: transparent; box-shadow: inset 0 0 0 1.5px var(--artist); }
+
+/* ---- カレンダー ---- */
+.cal-head { display: flex; align-items: center; gap: 4px; padding: 0 12px 6px; }
+.cal-head h2 { margin: 0 4px; font-size: 18px; min-width: 7.5em; text-align: center; }
+.icon-btn {
+  border: 0; background: transparent; font-size: 26px; line-height: 1;
+  width: 36px; height: 36px; border-radius: 50%; color: var(--accent);
+}
+.icon-btn:active { background: var(--accent-weak); }
+.btn.small { margin-left: auto; padding: 4px 12px; }
+.calendar {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+  margin: 0 8px; gap: 2px; touch-action: pan-y;
+}
+.cal-week { text-align: center; font-size: 11px; color: var(--sub); padding: 2px 0 4px; }
+.cal-week.sun, .num.sun { color: var(--live); }
+.cal-week.sat, .num.sat { color: var(--tv); }
+.cal-cell {
+  min-height: 74px; min-width: 0; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--card); padding: 3px 2px; text-align: left;
+  display: flex; flex-direction: column; gap: 2px; align-items: stretch; overflow: hidden;
+}
+.cal-cell.blank { background: transparent; border-color: transparent; }
+.cal-cell.past { opacity: .55; }
+.cal-cell.today .num {
+  background: var(--accent); color: #fff; border-radius: 999px; padding: 0 5px; align-self: flex-start;
+}
+.cal-cell.selected { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); opacity: 1; }
+.num { font-size: 12px; font-weight: 600; padding-left: 2px; line-height: 18px; }
+.pill {
+  display: block; font-size: 10px; line-height: 15px; padding: 0 3px; border-radius: 3px;
+  background: var(--artist); color: #fff; white-space: nowrap; overflow: hidden; text-overflow: clip;
+}
+.more { font-size: 10px; color: var(--sub); padding-left: 2px; line-height: 13px; }
+#day-events { padding-top: 4px; }
+.empty.small { padding: 16px; }
+@media (min-width: 560px) {
+  .cal-cell { min-height: 96px; padding: 4px; }
+  .pill { font-size: 11px; line-height: 17px; text-overflow: ellipsis; }
+}
