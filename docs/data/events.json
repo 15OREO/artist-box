@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-06T14:52:25.284Z",
+  "updatedAt": "2026-12-06T15:43:55.000Z",
   "status": {
     "higedan": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     },
     "backnumber": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     },
     "equallove": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     },
     "treasure": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     },
     "humpback": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     },
     "saucydog": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     },
     "orangespinycrab": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 3,
       "message": ""
     },
     "alstake": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     },
     "sleepingrices": {
       "ok": true,
-      "checkedAt": "2026-12-06T14:52:25.284Z",
-      "pages": 0,
+      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "pages": 8,
       "message": ""
     }
   },
@@ -118,6 +118,30 @@
       "url": "https://equal-love.jp/schedule"
     },
     {
+      "id": "655a76cbc89e",
+      "artistId": "backnumber",
+      "type": "other",
+      "title": "『映画ドラえもん のび太の蒸気時間車』最新予告映像公開",
+      "date": "2026-12-07",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "新曲「ハートの奥まで探してよ」が主題歌",
+      "url": "https://backnumber.info/schedule/list?tag=0"
+    },
+    {
+      "id": "2a3135b0b872",
+      "artistId": "humpback",
+      "type": "release",
+      "title": "Hump Back 2016-2026",
+      "date": "2026-12-07",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "1st mini album「夜になったら」から10周年の作品",
+      "url": "https://humpback.jp/contents/news"
+    },
+    {
       "id": "ec605016d86e",
       "artistId": "alstake",
       "type": "live",
@@ -148,7 +172,7 @@
       "title": "THE BAWDIES対バンツアー「THE MELTING POT SESSIONS」",
       "date": "2026-12-09",
       "endDate": "",
-      "time": "",
+      "time": "開場 18:00 / 開演 18:45",
       "venue": "郡山 HIPSHOT JAPAN",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
@@ -184,7 +208,7 @@
       "title": "THE BAWDIES対バンツアー「THE MELTING POT SESSIONS」",
       "date": "2026-12-10",
       "endDate": "",
-      "time": "",
+      "time": "開場 18:30 / 開演 19:00",
       "venue": "盛岡 CLUB CHANGE WAVE",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
@@ -196,7 +220,7 @@
       "title": "マヂラブ・野口衣織のマヂでラブになるTV #4",
       "date": "2026-12-11",
       "endDate": "",
-      "time": "",
+      "time": "21:00〜(プレミア公開)",
       "venue": "YouTube",
       "detail": "出演:野口衣織",
       "url": "https://equal-love.jp/schedule"
@@ -208,7 +232,7 @@
       "title": "イマフレランチ",
       "date": "2026-12-11",
       "endDate": "",
-      "time": "",
+      "time": "12:00〜",
       "venue": "Artistspoken",
       "detail": "出演:大場花菜",
       "url": "https://equal-love.jp/schedule"
@@ -274,6 +298,18 @@
       "url": "https://equal-love.jp/schedule"
     },
     {
+      "id": "3c2d4379e619",
+      "artistId": "treasure",
+      "type": "event",
+      "title": "TREASURE [NEW WAV] FINAL SPECIAL EVENT(オンラインサイン会・個別Meet&Greet)",
+      "date": "2026-12-12",
+      "endDate": "",
+      "time": "13:00〜19:00(予定)",
+      "venue": "WithLIVE Meet&Greet(オンライン)",
+      "detail": "応募抽選の当選者のみ。JUNKYUを除く9名で実施",
+      "url": "https://ygex.jp/treasure/news/detail.php?id=1137367"
+    },
+    {
       "id": "4d8fd92da474",
       "artistId": "saucydog",
       "type": "live",
@@ -308,6 +344,18 @@
       "venue": "福岡 小倉FUSE",
       "detail": "UNFAIR RULE×アルステイク×炙りなタウン",
       "url": "https://alstake.com/live"
+    },
+    {
+      "id": "630ae9e55b1d",
+      "artistId": "saucydog",
+      "type": "tv",
+      "title": "XMF2026 -日韓バンドフェス-(DAY2＆密着特番拡大版)",
+      "date": "2026-12-13",
+      "endDate": "",
+      "time": "19:00〜",
+      "venue": "TBSチャンネル1",
+      "detail": "",
+      "url": "https://saucydog.jp/news/1/"
     },
     {
       "id": "2185e016a513",
@@ -412,8 +460,8 @@
       "title": "TALTOナイト -EXTRA-",
       "date": "2026-12-16",
       "endDate": "",
-      "time": "",
-      "venue": "東京",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "shibuya eggman",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
     },
@@ -424,10 +472,22 @@
       "title": "イマフレランチ",
       "date": "2026-12-18",
       "endDate": "",
-      "time": "",
+      "time": "12:00〜",
       "venue": "Artistspoken",
       "detail": "出演:大場花菜",
       "url": "https://equal-love.jp/schedule"
+    },
+    {
+      "id": "6b5337dc62d6",
+      "artistId": "saucydog",
+      "type": "radio",
+      "title": "FM大阪「なんMEGA！」",
+      "date": "2026-12-18",
+      "endDate": "",
+      "time": "12:00〜17:00",
+      "venue": "FM大阪",
+      "detail": "秋澤ゲスト出演",
+      "url": "https://saucydog.jp/news/1/"
     },
     {
       "id": "6b94a62bf9ae",
@@ -592,7 +652,7 @@
       "title": "イマフレランチ",
       "date": "2026-12-25",
       "endDate": "",
-      "time": "",
+      "time": "12:00〜",
       "venue": "Artistspoken",
       "detail": "出演:大場花菜",
       "url": "https://equal-love.jp/schedule"
@@ -730,6 +790,18 @@
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
     },
     {
+      "id": "a28018c12a3c",
+      "artistId": "saucydog",
+      "type": "other",
+      "title": "TVアニメ『狼と香辛料 MERCHANT MEETS THE WISE WOLF』第2期 放送開始",
+      "date": "2027-01-13",
+      "endDate": "",
+      "time": "24:00〜",
+      "venue": "テレ東ほか",
+      "detail": "新曲「ふたりがふたりでいるために」がオープニング主題歌",
+      "url": "https://saucydog.jp/news/1/"
+    },
+    {
       "id": "cfb8df4f271d",
       "artistId": "saucydog",
       "type": "live",
@@ -748,8 +820,8 @@
       "title": "one-man tour「とは？」",
       "date": "2027-01-17",
       "endDate": "",
-      "time": "",
-      "venue": "岡山",
+      "time": "開場 16:30 / 開演 17:00",
+      "venue": "岡山 LIVEHOUSE image",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
     },
@@ -832,8 +904,8 @@
       "title": "one-man tour「とは？」",
       "date": "2027-01-24",
       "endDate": "",
-      "time": "",
-      "venue": "北海道",
+      "time": "開場 16:30 / 開演 17:00",
+      "venue": "北海道 SPiCE SAPPORO",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
     },
@@ -916,8 +988,8 @@
       "title": "one-man tour「とは？」",
       "date": "2027-02-07",
       "endDate": "",
-      "time": "",
-      "venue": "名古屋",
+      "time": "開場 16:30 / 開演 17:00",
+      "venue": "愛知 名古屋JAMMIN’",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
     },
@@ -928,8 +1000,8 @@
       "title": "one-man tour「とは？」",
       "date": "2027-02-11",
       "endDate": "",
-      "time": "",
-      "venue": "大阪",
+      "time": "開場 16:30 / 開演 17:00",
+      "venue": "大阪 Music Club JANUS",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
     },
@@ -944,6 +1016,18 @@
       "venue": "東京国際フォーラム ホールA",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
+    },
+    {
+      "id": "238dbbb90856",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "東京スカパラダイスオーケストラ ARENA TOUR 2027［SKA］SHOWDOWN Episode2",
+      "date": "2027-02-23",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "クロコくんホール(日本ガイシホール)",
+      "detail": "石原が出演",
+      "url": "https://saucydog.jp/news/1/"
     },
     {
       "id": "c60e3b54fc52",
@@ -976,8 +1060,8 @@
       "title": "one-man tour「とは？」",
       "date": "2027-02-26",
       "endDate": "",
-      "time": "",
-      "venue": "福岡",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "福岡 BEAT STATION",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
     },
@@ -988,10 +1072,82 @@
       "title": "one-man tour「とは？」",
       "date": "2027-03-01",
       "endDate": "",
-      "time": "",
-      "venue": "東京",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "東京 Zepp Shinjuku(TOKYO)",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
+    },
+    {
+      "id": "2a695184d5c3",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-03-10",
+      "endDate": "",
+      "time": "",
+      "venue": "東京 恵比寿LIQUIDROOM",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "02ed5b4637e3",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-03-12",
+      "endDate": "",
+      "time": "",
+      "venue": "大阪 心斎橋BIGCAT",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "59c6b174b4da",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "GENERATIONS TWO MAN LIVE 2027 \"OFF WE GO!!\"",
+      "date": "2027-03-16",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:30",
+      "venue": "Zepp Haneda (TOKYO)",
+      "detail": "Saucy Dog / GENERATIONS(2マン)",
+      "url": "https://saucydog.jp/news/1/"
+    },
+    {
+      "id": "709eb56f0e16",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-03-19",
+      "endDate": "",
+      "time": "",
+      "venue": "愛知 名古屋DIAMOND HALL",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "63e1c3f89841",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【奈良】",
+      "date": "2027-03-23",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "奈良NEVERLAND",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "18240d629ab0",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【和歌山】",
+      "date": "2027-03-24",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "和歌山 CLUB GATE",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
     },
     {
       "id": "1cd9f1a3aa41",
@@ -1006,6 +1162,30 @@
       "url": "https://orangespinycrab.com/live/"
     },
     {
+      "id": "cbd023029ba7",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【滋賀】",
+      "date": "2027-03-29",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "滋賀 106sHOUSE",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "9d0816549295",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【三重】",
+      "date": "2027-03-30",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "松阪 M'AXA",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
       "id": "019bc5e27621",
       "artistId": "sleepingrices",
       "type": "live",
@@ -1016,6 +1196,438 @@
       "venue": "東京",
       "detail": "",
       "url": "https://sleeping-rices.com/schedule/"
+    },
+    {
+      "id": "370721eaeee4",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【山梨】",
+      "date": "2027-04-05",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "甲府CONVICTION",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "35d65912da1d",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【島根】",
+      "date": "2027-04-09",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "松江B1",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "343cbb01c14b",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【岡山】",
+      "date": "2027-04-12",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "岡山CRAZYMAMA KINGDOM",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "cba82b955c09",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【広島】",
+      "date": "2027-04-13",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "広島CLUB QUATTRO",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "11b969cbdec3",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【山口】",
+      "date": "2027-04-15",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "周南RISING HALL",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "909f9739ac42",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-04-17",
+      "endDate": "",
+      "time": "",
+      "venue": "茨城 水戸LIGHT HOUSE",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "f169979188f6",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【宮崎】",
+      "date": "2027-04-19",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "宮崎LAZARUS",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "80d902f0b5f9",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【鹿児島】",
+      "date": "2027-04-21",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "鹿児島CAPARVO HALL",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "4a87662641f4",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【佐賀】",
+      "date": "2027-04-23",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "佐賀GEILS",
+      "detail": "Series 1 ライブハウス編1",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "8dfbfbbd7484",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-04-29",
+      "endDate": "",
+      "time": "",
+      "venue": "石川 金沢REDSUN",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "c496aa7c4988",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-05-08",
+      "endDate": "",
+      "time": "",
+      "venue": "山口 周南RISING HALL",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "91a4e00a67f0",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【茨城】",
+      "date": "2027-05-11",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "水戸ライトハウス",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "3970dfed07de",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【群馬】",
+      "date": "2027-05-13",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "高崎芸術劇場 スタジオシアター",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "f763c0300f90",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-05-13",
+      "endDate": "",
+      "time": "",
+      "venue": "福岡 福岡LIVE HOUSE OP's",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "888b389a7246",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-05-14",
+      "endDate": "",
+      "time": "",
+      "venue": "福岡 福岡LIVE HOUSE OP's",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "5dc716939962",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-05-16",
+      "endDate": "",
+      "time": "",
+      "venue": "高松 高松DIME",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "5793e877b7d0",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【青森】",
+      "date": "2027-05-18",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "青森Quarter",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "8a0bc9924096",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【秋田】",
+      "date": "2027-05-19",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "秋田Club SWINDLE",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "eb20295f3dca",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-05-19",
+      "endDate": "",
+      "time": "",
+      "venue": "宮城 仙台enn 2nd",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "2ab2f9cdc740",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-05-21",
+      "endDate": "",
+      "time": "",
+      "venue": "北海道 札幌SPiCE",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "c2c7d43f28c5",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【北海道】",
+      "date": "2027-05-25",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "旭川 CASINO DRIVE",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "29f951032ca0",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【北海道】",
+      "date": "2027-05-26",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "小樽GOLDSTONE",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "66a06c388385",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-05-27",
+      "endDate": "",
+      "time": "",
+      "venue": "千葉 千葉LOOK",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "bd544c69a5dd",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "君の人生のこれまでとこれからの違いツアー",
+      "date": "2027-06-05",
+      "endDate": "",
+      "time": "",
+      "venue": "岡山 岡山CRAZYMAMA KINGDOM",
+      "detail": "ワンマンツアー",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd"
+    },
+    {
+      "id": "cb47f832d882",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【長野】",
+      "date": "2027-06-08",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "長野CLUB JUNK BOX",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "e05b27fcb7c9",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【高知】",
+      "date": "2027-06-15",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "高知X-pt.",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "fbba3ecbdca5",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【徳島】",
+      "date": "2027-06-17",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "徳島club GRINDHOUSE",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "6473f8ae4286",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【香川】",
+      "date": "2027-06-18",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "高松festhalle",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "53100e8ada8f",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【富山】",
+      "date": "2027-06-22",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "富山SOUL POWER",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "722d626786ce",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【石川】",
+      "date": "2027-06-23",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "金沢EIGHT HALL",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "f1e5509530bb",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【沖縄】",
+      "date": "2027-06-30",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "沖縄 ミュージックタウン音市場",
+      "detail": "Series 2 ライブハウス編2",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "cd95af20b191",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【栃木】",
+      "date": "2027-07-31",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "栃木県総合文化センター メインホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "efb7e0cc0c0a",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【福島】",
+      "date": "2027-08-07",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "けんしん郡山文化センター 大ホール(郡山市民文化センター)",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "bac6882eaeed",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【山形】",
+      "date": "2027-08-08",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "山形 やまぎん県民ホール 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "41f73d2ac961",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【岩手】",
+      "date": "2027-08-11",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "トーサイクラシックホール岩手 大ホール(岩手県民会館)",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "4dec442ffb21",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【千葉】",
+      "date": "2027-08-19",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "千葉県文化会館 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
     },
     {
       "id": "c74153961087",
@@ -1030,6 +1642,18 @@
       "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
     },
     {
+      "id": "f25a95a5821f",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【静岡】",
+      "date": "2027-09-02",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "アクトシティ浜松 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
       "id": "6fa30aa38e80",
       "artistId": "backnumber",
       "type": "live",
@@ -1040,6 +1664,18 @@
       "venue": "東京",
       "detail": "FC会員限定ライブ",
       "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+    },
+    {
+      "id": "fae70ad1fd92",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【新潟】",
+      "date": "2027-09-09",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "新潟県民会館 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
     },
     {
       "id": "86c9a14631a8",
@@ -1066,6 +1702,30 @@
       "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
     },
     {
+      "id": "2113053b2215",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【福井】",
+      "date": "2027-09-11",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "福井 フェニックス・プラザ エルピス大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "70f44e09bfad",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【兵庫】",
+      "date": "2027-09-16",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "神戸国際会館こくさいホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
       "id": "c7c4e7f27076",
       "artistId": "backnumber",
       "type": "live",
@@ -1078,6 +1738,18 @@
       "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
     },
     {
+      "id": "d7ac4fe2f7e9",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【埼玉】",
+      "date": "2027-09-24",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "大宮ソニックシティ 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
       "id": "89d4ad3c04b3",
       "artistId": "backnumber",
       "type": "live",
@@ -1088,6 +1760,54 @@
       "venue": "大阪",
       "detail": "FC会員限定ライブ",
       "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+    },
+    {
+      "id": "25bc34238c59",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【愛媛】",
+      "date": "2027-09-26",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "松山市民会館 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "956ddfbeeba4",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【長崎】",
+      "date": "2027-09-28",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "ベネックス長崎ブリックホール 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "59287094ed9a",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【岐阜】",
+      "date": "2027-10-02",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "長良川国際会議場 メインホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "363fcdf10f86",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【京都】",
+      "date": "2027-10-08",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "ロームシアター京都 メインホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
     },
     {
       "id": "ea92feac738f",
@@ -1114,6 +1834,18 @@
       "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
     },
     {
+      "id": "03f03d926d9b",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【奈良】",
+      "date": "2027-10-10",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "なら100年会館 大ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
       "id": "ecc8b38173c3",
       "artistId": "backnumber",
       "type": "live",
@@ -1124,6 +1856,54 @@
       "venue": "石川",
       "detail": "FC会員限定ライブ",
       "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+    },
+    {
+      "id": "acb07161e15b",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【鳥取】",
+      "date": "2027-10-16",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "とりぎん文化会館 梨花ホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "b122ebbdb324",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【大分】",
+      "date": "2027-10-23",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "大分 iichikoグランシアタ",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "6d309ec6d7a5",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【熊本】",
+      "date": "2027-10-24",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "熊本城ホール メインホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
+    },
+    {
+      "id": "265e1781192b",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "47都道府県 TOUR たどる【高知】",
+      "date": "2027-10-30",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "新来島高知重工ホール・オレンジホール",
+      "detail": "Series 3 ホール編",
+      "url": "https://saucydog.jp/feature/tadorutour2027"
     }
   ]
 }
