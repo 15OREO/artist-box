@@ -9,7 +9,6 @@ const TYPES = {
 };
 const WEEK = ["日", "月", "火", "水", "木", "金", "土"];
 const HIDDEN_KEY = "hiddenArtists";
-const SEEN_KEY = "seenAddedAt"; // ここまでに追加された予定は確認済み(ISO 日時)
 // アーティストの色(artists.json の登録順に割り当て。artists.json に "color" があればそちらを優先)
 const PALETTE = [
   "#e5484d", "#0b84f3", "#30a46c", "#d97706", "#8e4ec6", "#e93d82",
@@ -74,8 +73,7 @@ async function load() {
   state.updatedAt = data.updatedAt;
   state.tickets = (data.tickets || []).filter((t) => parseDate(t.start) && parseDate(t.end));
   render();
-  // 受付中の抽選 → 新しいライブ の順に表示
-  if (!showTickets()) showNewLives();
+  showTickets();
 }
 
 function artistName(id) {
@@ -143,7 +141,7 @@ function renderEvents() {
   el.innerHTML = html;
 }
 
-function cardHtml(e, showRel, showMonth = false) {
+function cardHtml(e, showRel) {
     const d = parseDate(e.date);
     const w = d.getDay();
     const rel = showRel ? relLabel(d) : "";
@@ -154,7 +152,7 @@ function cardHtml(e, showRel, showMonth = false) {
     const where = [e.time, e.venue].filter(Boolean).join(" ・ ");
     return `
       <article class="card ${rel === "今日" ? "today" : ""}" data-id="${esc(e.id)}" tabindex="0" style="--artist:${esc(artistColor(e.artistId))}">
-        <div class="date">${showMonth ? `<span class="mo">${d.getFullYear() !== todayStart().getFullYear() ? `${d.getFullYear()}年<br>` : ""}${d.getMonth() + 1}月</span>` : ""}<span class="d">${d.getDate()}</span><span class="w ${w === 0 ? "sun" : w === 6 ? "sat" : ""}">${WEEK[w]}</span></div>
+        <div class="date"><span class="d">${d.getDate()}</span><span class="w ${w === 0 ? "sun" : w === 6 ? "sat" : ""}">${WEEK[w]}</span></div>
         <div class="body">
           <div class="meta">
             <span class="badge ${esc(e.type)}">${TYPES[e.type] ?? "その他"}</span>
@@ -255,50 +253,14 @@ function showTickets() {
 function closeTickets() {
   $("#tickets").hidden = true;
   document.body.classList.remove("sheet-open");
-  showNewLives();
 }
 
 // アプリを裏に回して30分以上たってから戻ったときも、受付中の抽選をもう一度出す
 let hiddenAt = 0;
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) hiddenAt = Date.now();
-  else if (hiddenAt && Date.now() - hiddenAt > 30 * 60000 && $("#tickets").hidden && $("#new-lives").hidden) showTickets();
+  else if (hiddenAt && Date.now() - hiddenAt > 30 * 60000 && $("#tickets").hidden) showTickets();
 });
-
-// ---- 新しいライブのお知らせ ----
-function newLives() {
-  const seen = localStorage.getItem(SEEN_KEY) || "";
-  const today = todayStart();
-  return state.events
-    .filter((e) => e.type === "live" && e.addedAt && e.addedAt > seen && !state.hidden.has(e.artistId))
-    .filter((e) => (parseDate(e.endDate) || parseDate(e.date)) >= today)
-    .sort((a, b) => a.date.localeCompare(b.date));
-}
-
-function showNewLives() {
-  const list = newLives();
-  if (!list.length) return;
-  // アーティストごとにまとめる(並びはアーティスト一覧と同じ)
-  let html = "";
-  for (const a of state.artists) {
-    const mine = list.filter((e) => e.artistId === a.id);
-    if (!mine.length) continue;
-    html += `<div class="month new-artist" style="--artist:${esc(a.color)}"><i class="dot"></i>${esc(a.name)}(${mine.length}件)</div>`;
-    html += mine.map((e) => cardHtml(e, true, true).replace('class="card ', 'class="card open ')).join("");
-  }
-  $("#new-lives-title").textContent = `🎫 新しいライブ(${list.length}件)`;
-  $("#new-lives-list").innerHTML = html;
-  $("#new-lives").hidden = false;
-  document.body.classList.add("sheet-open");
-}
-
-function closeNewLives() {
-  // 今あるデータの中で一番新しい追加日時までを確認済みにする
-  const latest = state.events.reduce((m, e) => (e.addedAt && e.addedAt > m ? e.addedAt : m), "");
-  if (latest) localStorage.setItem(SEEN_KEY, latest);
-  $("#new-lives").hidden = true;
-  document.body.classList.remove("sheet-open");
-}
 
 // ---- カレンダー ----
 function renderCalChips() {
@@ -445,8 +407,6 @@ document.addEventListener("click", (ev) => {
     closeTickets();
   } else if (t.matches("[data-open-tickets]")) {
     showTickets();
-  } else if (t.matches("[data-close-new]")) {
-    closeNewLives();
   } else if (t.matches("[data-day]")) {
     state.selected = t.dataset.day;
     document.querySelectorAll(".cal-cell.selected").forEach((c) => c.classList.remove("selected"));
@@ -509,7 +469,6 @@ $("#calendar").addEventListener("touchend", (ev) => {
 
 document.addEventListener("keydown", (ev) => {
   if (ev.key === "Escape" && !$("#tickets").hidden) return closeTickets();
-  if (ev.key === "Escape" && !$("#new-lives").hidden) return closeNewLives();
   if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches("article.card")) {
     ev.preventDefault();
     ev.target.classList.toggle("open");

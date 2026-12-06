@@ -217,7 +217,7 @@ main { max-width: 640px; margin: 0 auto; }
   .pill { font-size: 11px; line-height: 17px; text-overflow: ellipsis; }
 }
 
-/* ---- 新しいライブのお知らせ ---- */
+/* ---- 全面表示の画面(受付中の抽選) ---- */
 body.sheet-open { overflow: hidden; }
 .sheet {
   position: fixed; inset: 0; z-index: 50; background: var(--bg);
@@ -238,7 +238,6 @@ body.sheet-open { overflow: hidden; }
 }
 .sheet .hint { max-width: 640px; margin: 10px auto 0; }
 .sheet .event-list { max-width: 640px; margin: 0 auto; }
-.new-artist { display: flex; align-items: center; color: var(--text); font-size: 15px; }
 .sheet-foot { max-width: 640px; margin: 8px auto 0; padding: 0 16px; }
 .btn.wide { width: 100%; padding: 12px; font-size: 15px; font-weight: 600; }
 .date .mo { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 2px; text-align: center; }
