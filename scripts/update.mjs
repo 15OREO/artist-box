@@ -269,6 +269,8 @@ async function main() {
   const artistIds = new Set(artists.map((a) => a.id));
   let events = (prev.events || []).filter((e) => artistIds.has(e.artistId));
   const status = Object.fromEntries(Object.entries(prev.status || {}).filter(([id]) => artistIds.has(id)));
+  // 予定を初めて見つけた日時(アプリの「新しいライブ」表示に使う)。既存の予定は元の値を引き継ぐ
+  const addedAtById = new Map((prev.events || []).map((e) => [e.id, e.addedAt || ""]));
 
   for (const artist of targets) {
     console.log(`▶ ${artist.name}`);
@@ -289,7 +291,8 @@ async function main() {
       // このアーティストの「これからの予定」は最新の結果で置き換え、過去分は残す
       const past = events.filter((e) => e.artistId === artist.id && (e.endDate || e.date) < todayStr);
       const others = events.filter((e) => e.artistId !== artist.id);
-      const merged = new Map([...past, ...found].map((e) => [e.id, e]));
+      const stamped = found.map((e) => ({ ...e, addedAt: addedAtById.has(e.id) ? addedAtById.get(e.id) : now }));
+      const merged = new Map([...past, ...stamped].map((e) => [e.id, e]));
       events = [...others, ...merged.values()];
       status[artist.id] = { ok: true, checkedAt: now, pages: pages.length, message: "", hash };
       console.log(`  ${pages.length}ページ読んで ${found.length}件見つかりました`);

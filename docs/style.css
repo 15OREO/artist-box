@@ -216,3 +216,29 @@ main { max-width: 640px; margin: 0 auto; }
   .cal-cell { min-height: 96px; padding: 4px; }
   .pill { font-size: 11px; line-height: 17px; text-overflow: ellipsis; }
 }
+
+/* ---- 新しいライブのお知らせ ---- */
+body.sheet-open { overflow: hidden; }
+.sheet {
+  position: fixed; inset: 0; z-index: 50; background: var(--bg);
+  overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding-bottom: calc(16px + var(--safe-b));
+}
+.sheet[hidden] { display: none; }
+.sheet-head {
+  position: sticky; top: 0; z-index: 1;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: calc(12px + var(--safe-t)) 12px 10px 16px;
+  background: linear-gradient(90deg, #ff3434, #ff914d); color: #fff;
+}
+.sheet-head h2 { margin: 0; font-size: 19px; }
+.close {
+  border: 0; background: rgb(255 255 255 / .22); color: #fff;
+  width: 40px; height: 40px; border-radius: 50%; font-size: 28px; line-height: 1; flex: none;
+}
+.sheet .hint { max-width: 640px; margin: 10px auto 0; }
+.sheet .event-list { max-width: 640px; margin: 0 auto; }
+.new-artist { display: flex; align-items: center; color: var(--text); font-size: 15px; }
+.sheet-foot { max-width: 640px; margin: 8px auto 0; padding: 0 16px; }
+.btn.wide { width: 100%; padding: 12px; font-size: 15px; font-weight: 600; }
+.date .mo { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 2px; text-align: center; }

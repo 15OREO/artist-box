@@ -55,6 +55,17 @@
     </section>
   </main>
 
+  <!-- 新しいライブのお知らせ(前回アプリを開いた後に追加されたライブ) -->
+  <div id="new-lives" class="sheet" role="dialog" aria-modal="true" aria-labelledby="new-lives-title" hidden>
+    <div class="sheet-head">
+      <h2 id="new-lives-title">🎫 新しいライブ</h2>
+      <button class="close" data-close-new aria-label="閉じる">&times;</button>
+    </div>
+    <p class="hint">前回アプリを開いた後に追加されたライブです。抽選・チケットの受付は「公式ページ」から確認してください。</p>
+    <div id="new-lives-list" class="event-list"></div>
+    <div class="sheet-foot"><button class="btn primary wide" data-close-new>確認した</button></div>
+  </div>
+
   <nav class="tabbar">
     <button class="tab active" data-view="calendar" aria-label="カレンダー">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 8h14v10H5V10z"/></svg>

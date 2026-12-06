@@ -9,6 +9,7 @@ const TYPES = {
 };
 const WEEK = ["日", "月", "火", "水", "木", "金", "土"];
 const HIDDEN_KEY = "hiddenArtists";
+const SEEN_KEY = "seenAddedAt"; // ここまでに追加された予定は確認済み(ISO 日時)
 // アーティストの色(artists.json の登録順に割り当て。artists.json に "color" があればそちらを優先)
 const PALETTE = [
   "#e5484d", "#0b84f3", "#30a46c", "#d97706", "#8e4ec6", "#e93d82",
@@ -71,6 +72,7 @@ async function load() {
   state.status = data.status || {};
   state.updatedAt = data.updatedAt;
   render();
+  showNewLives();
 }
 
 function artistName(id) {
@@ -138,7 +140,7 @@ function renderEvents() {
   el.innerHTML = html;
 }
 
-function cardHtml(e, showRel) {
+function cardHtml(e, showRel, showMonth = false) {
     const d = parseDate(e.date);
     const w = d.getDay();
     const rel = showRel ? relLabel(d) : "";
@@ -149,7 +151,7 @@ function cardHtml(e, showRel) {
     const where = [e.time, e.venue].filter(Boolean).join(" ・ ");
     return `
       <article class="card ${rel === "今日" ? "today" : ""}" data-id="${esc(e.id)}" tabindex="0" style="--artist:${esc(artistColor(e.artistId))}">
-        <div class="date"><span class="d">${d.getDate()}</span><span class="w ${w === 0 ? "sun" : w === 6 ? "sat" : ""}">${WEEK[w]}</span></div>
+        <div class="date">${showMonth ? `<span class="mo">${d.getFullYear() !== todayStart().getFullYear() ? `${d.getFullYear()}年<br>` : ""}${d.getMonth() + 1}月</span>` : ""}<span class="d">${d.getDate()}</span><span class="w ${w === 0 ? "sun" : w === 6 ? "sat" : ""}">${WEEK[w]}</span></div>
         <div class="body">
           <div class="meta">
             <span class="badge ${esc(e.type)}">${TYPES[e.type] ?? "その他"}</span>
@@ -194,6 +196,41 @@ function renderArtists() {
         </li>`;
       })
       .join("") || `<li class="empty">登録されたアーティストはまだいません</li>`;
+}
+
+// ---- 新しいライブのお知らせ ----
+function newLives() {
+  const seen = localStorage.getItem(SEEN_KEY) || "";
+  const today = todayStart();
+  return state.events
+    .filter((e) => e.type === "live" && e.addedAt && e.addedAt > seen && !state.hidden.has(e.artistId))
+    .filter((e) => (parseDate(e.endDate) || parseDate(e.date)) >= today)
+    .sort((a, b) => a.date.localeCompare(b.date));
+}
+
+function showNewLives() {
+  const list = newLives();
+  if (!list.length) return;
+  // アーティストごとにまとめる(並びはアーティスト一覧と同じ)
+  let html = "";
+  for (const a of state.artists) {
+    const mine = list.filter((e) => e.artistId === a.id);
+    if (!mine.length) continue;
+    html += `<div class="month new-artist" style="--artist:${esc(a.color)}"><i class="dot"></i>${esc(a.name)}(${mine.length}件)</div>`;
+    html += mine.map((e) => cardHtml(e, true, true).replace('class="card ', 'class="card open ')).join("");
+  }
+  $("#new-lives-title").textContent = `🎫 新しいライブ(${list.length}件)`;
+  $("#new-lives-list").innerHTML = html;
+  $("#new-lives").hidden = false;
+  document.body.classList.add("sheet-open");
+}
+
+function closeNewLives() {
+  // 今あるデータの中で一番新しい追加日時までを確認済みにする
+  const latest = state.events.reduce((m, e) => (e.addedAt && e.addedAt > m ? e.addedAt : m), "");
+  if (latest) localStorage.setItem(SEEN_KEY, latest);
+  $("#new-lives").hidden = true;
+  document.body.classList.remove("sheet-open");
 }
 
 // ---- カレンダー ----
@@ -336,7 +373,9 @@ function downloadIcs(e) {
 document.addEventListener("click", (ev) => {
   const t = ev.target.closest("button, a, article.card, input");
   if (!t) return;
-  if (t.matches("[data-day]")) {
+  if (t.matches("[data-close-new]")) {
+    closeNewLives();
+  } else if (t.matches("[data-day]")) {
     state.selected = t.dataset.day;
     document.querySelectorAll(".cal-cell.selected").forEach((c) => c.classList.remove("selected"));
     t.classList.add("selected");
@@ -372,7 +411,7 @@ document.addEventListener("click", (ev) => {
     document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b === t));
     for (const name of VIEWS) $(`#view-${name}`).hidden = v !== name;
     window.scrollTo(0, 0);
-  } else if (t.matches("article.card")) {
+  } else if (t.matches("article.card") && !t.closest("#new-lives")) {
     t.classList.toggle("open");
   }
 });
@@ -397,6 +436,7 @@ $("#calendar").addEventListener("touchend", (ev) => {
 });
 
 document.addEventListener("keydown", (ev) => {
+  if (ev.key === "Escape" && !$("#new-lives").hidden) return closeNewLives();
   if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches("article.card")) {
     ev.preventDefault();
     ev.target.classList.toggle("open");
