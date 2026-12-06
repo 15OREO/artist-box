@@ -16,7 +16,10 @@
 <body>
   <header class="topbar">
     <h1 class="brand">ARTIST BOX</h1>
-    <span id="updated" class="updated"></span>
+    <div class="top-right">
+      <button id="open-tickets" class="ticket-btn" data-open-tickets hidden></button>
+      <span id="updated" class="updated"></span>
+    </div>
   </header>
 
   <main>
@@ -54,6 +57,17 @@
       <ul id="artist-list" class="artist-list"></ul>
     </section>
   </main>
+
+  <!-- 受付中の抽選(受付期間中はアプリを開くたびに表示) -->
+  <div id="tickets" class="sheet" role="dialog" aria-modal="true" aria-labelledby="tickets-title" hidden>
+    <div class="sheet-head">
+      <h2 id="tickets-title">🎟 受付中の抽選</h2>
+      <button class="close" data-close-tickets aria-label="閉じる">&times;</button>
+    </div>
+    <p class="hint">いま受付期間中の抽選・先行です。受付が終わるまで、アプリを開くたびに表示します。</p>
+    <div id="tickets-list" class="event-list"></div>
+    <div class="sheet-foot"><button class="btn primary wide" data-close-tickets>閉じる</button></div>
+  </div>
 
   <!-- 新しいライブのお知らせ(前回アプリを開いた後に追加されたライブ) -->
   <div id="new-lives" class="sheet" role="dialog" aria-modal="true" aria-labelledby="new-lives-title" hidden>

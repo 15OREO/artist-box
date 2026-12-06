@@ -314,7 +314,9 @@ async function main() {
   if (dry) return;
   events = events.filter((e) => (e.endDate || e.date) >= cutoff);
   events.sort((a, b) => a.date.localeCompare(b.date));
-  await writeFile(new URL("events.json", DATA), JSON.stringify({ updatedAt: now, status, events }, null, 2) + "\n");
+  // 抽選・チケットの受付期間(tickets)はこのスクリプトでは集めないので、前回の内容をそのまま残す
+  const tickets = prev.tickets || [];
+  await writeFile(new URL("events.json", DATA), JSON.stringify({ updatedAt: now, status, events, tickets }, null, 2) + "\n");
   console.log(`完了: 合計 ${events.length}件`);
 }
 

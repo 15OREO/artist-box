@@ -17,6 +17,16 @@ Claude APIキーは使わない方針。GitHub Actions の `update-schedule` は
    - date は YYYY-MM-DD。日付が特定できない予定は入れない。推測で作らない
    - id は `sha1("artistId|type|date|title")` の先頭12桁(scripts/update.mjs と同じ)
    - 過去の予定は120日分まで残してよい。`updatedAt` と `status[artistId].checkedAt` を更新
+   - **抽選・チケットの受付期間**は `docs/data/events.json` の `tickets` に入れる(アプリは受付期間中、起動のたびに一覧を出す)
+     - 形式: `{id, artistId, name, target, start, startTime, end, endTime, detail, url, addedAt}`
+       - name: 受付の名前(例「FC1次先行」「オフィシャル抽選先行」)、target: 対象の公演・イベント名(日程・会場も短く)
+       - start / end は YYYY-MM-DD、startTime / endTime は「18:00」「23:59」など(不明なら空文字)、url は受付の詳細が書かれたページ
+       - id は `sha1("artistId|ticket|start|name+target")` の先頭12桁
+     - **受付開始日と締切日の両方がページに書かれているものだけ**入れる。片方しか分からないものは入れない。推測で作らない
+     - 受付期間は一覧ページではなくニュースの詳細ページにだけ書かれていることが多い。「受付」「先行」「抽選」「チケット」を含む
+       お知らせは詳細ページも読む(例: `curl -sL -A "<scripts/update.mjs の USER_AGENT>" <URL>`)
+     - FC 限定の受付も入れてよい(会員向けかどうかは detail に書く)。一般発売(先着)は入れない
+     - 締切から30日以上たったものは消してよい
 3. `docs/sw.js` は変更不要(データはネットワーク優先で読む)。アプリ本体を変えたときだけ `VERSION` を上げる
 4. コミットして push → 1〜2分で Pages に反映
 

@@ -242,3 +242,20 @@ body.sheet-open { overflow: hidden; }
 .sheet-foot { max-width: 640px; margin: 8px auto 0; padding: 0 16px; }
 .btn.wide { width: 100%; padding: 12px; font-size: 15px; font-weight: 600; }
 .date .mo { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 2px; text-align: center; }
+
+/* ---- 受付中の抽選 ---- */
+.top-right { display: flex; align-items: center; gap: 8px; }
+.ticket-btn {
+  border: 0; border-radius: 999px; padding: 4px 10px; font-size: 12px; font-weight: 700;
+  background: linear-gradient(90deg, #ff3434, #ff914d); color: #fff;
+}
+.ticket-btn[hidden] { display: none; }
+.badge.ticket { background: #ff5a3c; }
+.date.deadline { background: #ffe9e2; }
+.date.deadline .mo { color: #e5484d; }
+.date.deadline.urgent { background: #e5484d; }
+.date.deadline.urgent .mo, .date.deadline.urgent .d, .date.deadline.urgent .w { color: #fff; }
+.soon.urgent { color: #e5484d; }
+@media (prefers-color-scheme: dark) {
+  .date.deadline { background: #3a1f1b; }
+}

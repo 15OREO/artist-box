@@ -1970,5 +1970,46 @@
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-06T15:44:00.000Z"
     }
+  ],
+  "tickets": [
+    {
+      "id": "05773213c1ef",
+      "artistId": "saucydog",
+      "name": "FC1次先行(series3)",
+      "target": "47都道府県 TOUR たどる Series 3 ホール編(2027年7月〜10月)",
+      "start": "2026-12-01",
+      "startTime": "18:00",
+      "end": "2026-12-08",
+      "endTime": "23:59",
+      "detail": "サウシードッグオーナーズ会員対象。1人2枚まで申し込み可能",
+      "url": "https://saucydog.jp/feature/tadorutour2027",
+      "addedAt": "2026-12-06T17:30:00.000Z"
+    },
+    {
+      "id": "8847988e592f",
+      "artistId": "equallove",
+      "name": "FC会員 抽選先行",
+      "target": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」(2027/2/24・2/25 バンテリンドーム ナゴヤ)",
+      "start": "2026-12-05",
+      "startTime": "17:30",
+      "end": "2026-12-13",
+      "endTime": "23:59",
+      "detail": "価格改定後の550円コースの会員が対象(440円コースの方はコース変更が必要)",
+      "url": "https://equal-love.jp/news/detail/12515",
+      "addedAt": "2026-12-06T17:30:00.000Z"
+    },
+    {
+      "id": "922deb8224b6",
+      "artistId": "equallove",
+      "name": "FC限定 抽選先行",
+      "target": "生誕祭イベント(1月)佐々木舞香・髙松瞳 生誕祭(2027/1/14 都内某所)",
+      "start": "2026-12-03",
+      "startTime": "17:00",
+      "end": "2026-12-21",
+      "endTime": "23:59",
+      "detail": "1月生誕祭メンバーを推しメン指定しているFC会員限定。550円コースの会員が対象",
+      "url": "https://equal-love.jp/news/detail/12514",
+      "addedAt": "2026-12-06T17:30:00.000Z"
+    }
   ]
 }

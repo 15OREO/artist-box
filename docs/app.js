@@ -21,6 +21,7 @@ const state = {
   artists: [],
   events: [],
   status: {},
+  tickets: [],
   updatedAt: null,
   period: "upcoming",
   type: "all",
@@ -71,8 +72,10 @@ async function load() {
   state.events = (data.events || []).filter((e) => parseDate(e.date));
   state.status = data.status || {};
   state.updatedAt = data.updatedAt;
+  state.tickets = (data.tickets || []).filter((t) => parseDate(t.start) && parseDate(t.end));
   render();
-  showNewLives();
+  // 受付中の抽選 → 新しいライブ の順に表示
+  if (!showTickets()) showNewLives();
 }
 
 function artistName(id) {
@@ -198,6 +201,70 @@ function renderArtists() {
       .join("") || `<li class="empty">登録されたアーティストはまだいません</li>`;
 }
 
+// ---- 受付中の抽選 ----
+function openTickets() {
+  const today = todayStart();
+  return state.tickets
+    .filter((t) => !state.hidden.has(t.artistId) && parseDate(t.start) <= today && today <= parseDate(t.end))
+    .sort((a, b) => a.end.localeCompare(b.end) || (a.endTime || "").localeCompare(b.endTime || ""));
+}
+
+function md(ymd) {
+  const d = parseDate(ymd);
+  return `${d.getMonth() + 1}/${d.getDate()}(${WEEK[d.getDay()]})`;
+}
+
+function ticketHtml(t) {
+  const left = daysFromToday(parseDate(t.end));
+  const remain = left === 0 ? "今日締切" : left === 1 ? "明日締切" : `締切まであと${left}日`;
+  return `
+    <article class="card open ticket" style="--artist:${esc(artistColor(t.artistId))}">
+      <div class="date deadline ${left <= 1 ? "urgent" : ""}"><span class="mo">締切</span><span class="d">${parseDate(t.end).getDate()}</span><span class="w">${parseDate(t.end).getMonth() + 1}月</span></div>
+      <div class="body">
+        <div class="meta">
+          <span class="badge ticket">${esc(t.name)}</span>
+          <span class="artist-name"><i class="dot"></i>${esc(artistName(t.artistId))}</span>
+          <span class="soon ${left <= 1 ? "urgent" : ""}">${remain}</span>
+        </div>
+        <div class="title">${esc(t.target)}</div>
+        <div class="where">受付:${md(t.start)}${t.startTime ? " " + esc(t.startTime) : ""} 〜 ${md(t.end)}${t.endTime ? " " + esc(t.endTime) : ""}</div>
+        ${t.detail ? `<div class="detail">${esc(t.detail)}</div>` : ""}
+        <div class="actions">
+          ${t.url ? `<a class="btn primary" href="${esc(t.url)}" target="_blank" rel="noopener">受付ページを開く</a>` : ""}
+        </div>
+      </div>
+    </article>`;
+}
+
+function renderTicketButton() {
+  const n = openTickets().length;
+  $("#open-tickets").hidden = !n;
+  $("#open-tickets").textContent = `🎟 受付中 ${n}`;
+}
+
+function showTickets() {
+  const list = openTickets();
+  if (!list.length) return false;
+  $("#tickets-title").textContent = `🎟 受付中の抽選(${list.length}件)`;
+  $("#tickets-list").innerHTML = list.map(ticketHtml).join("");
+  $("#tickets").hidden = false;
+  document.body.classList.add("sheet-open");
+  return true;
+}
+
+function closeTickets() {
+  $("#tickets").hidden = true;
+  document.body.classList.remove("sheet-open");
+  showNewLives();
+}
+
+// アプリを裏に回して30分以上たってから戻ったときも、受付中の抽選をもう一度出す
+let hiddenAt = 0;
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) hiddenAt = Date.now();
+  else if (hiddenAt && Date.now() - hiddenAt > 30 * 60000 && $("#tickets").hidden && $("#new-lives").hidden) showTickets();
+});
+
 // ---- 新しいライブのお知らせ ----
 function newLives() {
   const seen = localStorage.getItem(SEEN_KEY) || "";
@@ -320,6 +387,7 @@ function renderUpdated() {
 }
 
 function render() {
+  renderTicketButton();
   renderCalChips();
   renderCalendar();
   renderChips();
@@ -373,7 +441,11 @@ function downloadIcs(e) {
 document.addEventListener("click", (ev) => {
   const t = ev.target.closest("button, a, article.card, input");
   if (!t) return;
-  if (t.matches("[data-close-new]")) {
+  if (t.matches("[data-close-tickets]")) {
+    closeTickets();
+  } else if (t.matches("[data-open-tickets]")) {
+    showTickets();
+  } else if (t.matches("[data-close-new]")) {
     closeNewLives();
   } else if (t.matches("[data-day]")) {
     state.selected = t.dataset.day;
@@ -411,7 +483,7 @@ document.addEventListener("click", (ev) => {
     document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b === t));
     for (const name of VIEWS) $(`#view-${name}`).hidden = v !== name;
     window.scrollTo(0, 0);
-  } else if (t.matches("article.card") && !t.closest("#new-lives")) {
+  } else if (t.matches("article.card") && !t.closest(".sheet")) {
     t.classList.toggle("open");
   }
 });
@@ -436,6 +508,7 @@ $("#calendar").addEventListener("touchend", (ev) => {
 });
 
 document.addEventListener("keydown", (ev) => {
+  if (ev.key === "Escape" && !$("#tickets").hidden) return closeTickets();
   if (ev.key === "Escape" && !$("#new-lives").hidden) return closeNewLives();
   if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches("article.card")) {
     ev.preventDefault();
