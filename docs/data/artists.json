@@ -1,13 +1,239 @@
 [
-  { "id": "higedan", "name": "Official髭男dism", "url": "https://higedan.com/" },
-  { "id": "backnumber", "name": "back number", "url": "https://backnumber.info/" },
-  { "id": "equallove", "name": "=LOVE", "url": "https://equal-love.jp/" },
-  { "id": "treasure", "name": "TREASURE", "url": "https://ygex.jp/treasure/" },
-  { "id": "humpback", "name": "Hump Back", "url": "https://humpback.jp/" },
-  { "id": "saucydog", "name": "Saucy Dog", "url": "https://saucydog.jp/" },
-  { "id": "orangespinycrab", "name": "オレンジスパイニクラブ", "url": "https://orangespinycrab.com/" },
-  { "id": "alstake", "name": "アルステイク", "url": "https://alstake.com/" },
-  { "id": "cutiestreet", "name": "CUTIE STREET", "url": "https://cutiestreet.asobisystem.com/",
+  {"id": "higedan", "name": "Official髭男dism", "url": "https://higedan.com/",
+    "profile": {
+      "photo": "https://higedan.com/static/officialhigedandism/contents/upimg/artist-photo_2507_hisdhdhifh.jpg",
+      "ltr": true,
+      "source": "https://higedan.com/feature/profile_of",
+      "members": [
+        {
+          "part": "Drs",
+          "name": "松浦匡希"
+        },
+        {
+          "part": "Vo/Pf",
+          "name": "藤原聡"
+        },
+        {
+          "part": "Gt",
+          "name": "小笹大輔"
+        },
+        {
+          "part": "Ba/Sax",
+          "name": "楢﨑誠"
+        }
+      ]
+    } },
+  {"id": "backnumber", "name": "back number", "url": "https://backnumber.info/",
+    "profile": {
+      "photo": "https://backnumber.info/static/backnumber/official/artistph/ph_main_202511_45hgldir.jpg",
+      "ltr": true,
+      "source": "https://backnumber.info/feature/profile",
+      "members": [
+        {
+          "part": "Vo.Gu.",
+          "name": "清水 依与吏"
+        },
+        {
+          "part": "Ba.Cho.",
+          "name": "小島 和也"
+        },
+        {
+          "part": "Dr.",
+          "name": "栗原 寿"
+        }
+      ]
+    } },
+  {"id": "equallove", "name": "=LOVE", "url": "https://equal-love.jp/",
+    "profile": {
+      "source": "https://equal-love.jp/feature/profile",
+      "members": [
+        {
+          "name": "大谷 映美里",
+          "note": "OTANI EMIRI",
+          "img": "https://equal-love.jp/image/profile/otani_emiri.jpg"
+        },
+        {
+          "name": "大場 花菜",
+          "note": "OBA HANA",
+          "img": "https://equal-love.jp/image/profile/oba_hana.jpg"
+        },
+        {
+          "name": "音嶋 莉沙",
+          "note": "OTOSHIMA RISA",
+          "img": "https://equal-love.jp/image/profile/otoshima_risa.jpg"
+        },
+        {
+          "name": "齋藤 樹愛羅",
+          "note": "SAITO KIARA",
+          "img": "https://equal-love.jp/image/profile/saito_kiara.jpg"
+        },
+        {
+          "name": "佐々木 舞香",
+          "note": "SASAKI MAIKA",
+          "img": "https://equal-love.jp/image/profile/sasaki_maika.jpg"
+        },
+        {
+          "name": "髙松 瞳",
+          "note": "TAKAMATSU HITOMI",
+          "img": "https://equal-love.jp/image/profile/takamatsu_hitomi.jpg"
+        },
+        {
+          "name": "瀧脇 笙古",
+          "note": "TAKIWAKI SHOKO",
+          "img": "https://equal-love.jp/image/profile/takiwaki_shoko.jpg"
+        },
+        {
+          "name": "野口 衣織",
+          "note": "NOGUCHI IORI",
+          "img": "https://equal-love.jp/image/profile/noguchi_iori.jpg"
+        },
+        {
+          "name": "諸橋 沙夏",
+          "note": "MOROHASHI SANA",
+          "img": "https://equal-love.jp/image/profile/morohashi_sana.jpg"
+        },
+        {
+          "name": "山本 杏奈",
+          "note": "YAMAMOTO ANNA",
+          "img": "https://equal-love.jp/image/profile/yamamoto_anna.jpg"
+        }
+      ]
+    } },
+  {"id": "treasure", "name": "TREASURE", "url": "https://ygex.jp/treasure/",
+    "profile": {
+      "photo": "https://img.imageimg.net/artist/treasure/img/profile_group_1000302.jpg",
+      "source": "https://ygex.jp/treasure/profile/",
+      "members": [
+        {
+          "name": "CHOI HYUN SUK",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002145.jpg"
+        },
+        {
+          "name": "JIHOON",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002146.jpg"
+        },
+        {
+          "name": "YOSHI",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002147.jpg"
+        },
+        {
+          "name": "JUNKYU",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002148.jpg"
+        },
+        {
+          "name": "YOON JAE HYUK",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002150.jpg"
+        },
+        {
+          "name": "ASAHI",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002151.jpg"
+        },
+        {
+          "name": "DOYOUNG",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002153.jpg"
+        },
+        {
+          "name": "HARUTO",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002154.jpg"
+        },
+        {
+          "name": "PARK JEONG WOO",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002155.jpg"
+        },
+        {
+          "name": "SO JUNG HWAN",
+          "img": "https://img.imageimg.net/artist/treasure/img/member_1002156.jpg"
+        }
+      ]
+    } },
+  {"id": "humpback", "name": "Hump Back", "url": "https://humpback.jp/",
+    "profile": {
+      "photo": "https://humpback.jp/s3/skiyaki/uploads/artist_photo/image/25102/351f2a8d-9352-48c0-abcc-8e75a82ad50c.png",
+      "source": "https://humpback.jp/profiles",
+      "members": [
+        {
+          "part": "Vo./Gt.",
+          "name": "林萌々子"
+        },
+        {
+          "part": "Ba./Cho.",
+          "name": "ぴか"
+        },
+        {
+          "part": "Dr./Cho.",
+          "name": "美咲"
+        }
+      ]
+    } },
+  {"id": "saucydog", "name": "Saucy Dog", "url": "https://saucydog.jp/",
+    "profile": {
+      "photo": "https://saucydog.jp/static/saucydog/official/top/ph_main_2410_ONLGXdTQ.jpg",
+      "source": "https://saucydog.jp/feature/biography",
+      "members": [
+        {
+          "part": "Vo/Gt",
+          "name": "石原 慎也",
+          "note": "誕生日 3月3日",
+          "img": "https://saucydog.jp/static/saucydog/official/biography/ph_sub01_2410_ONLGXdTQ.jpg"
+        },
+        {
+          "part": "Ba",
+          "name": "秋澤 和貴",
+          "note": "誕生日 12月18日",
+          "img": "https://saucydog.jp/static/saucydog/official/biography/ph_sub02_2410_ONLGXdTQ.jpg"
+        },
+        {
+          "part": "Dr/Cho",
+          "name": "せと ゆいか",
+          "note": "誕生日 1月22日",
+          "img": "https://saucydog.jp/static/saucydog/official/biography/ph_sub03_2410_ONLGXdTQ.jpg"
+        }
+      ]
+    } },
+  {"id": "orangespinycrab", "name": "オレンジスパイニクラブ", "url": "https://orangespinycrab.com/",
+    "profile": {
+      "photo": "https://orangespinycrab.com/cms/wp-content/uploads/2026/06/サブ_L2230239-1024x683.jpg",
+      "ltr": true,
+      "source": "https://orangespinycrab.com/profile/",
+      "members": [
+        {
+          "part": "dr",
+          "name": "ゆりと"
+        },
+        {
+          "part": "gt/cho",
+          "name": "スズキナオト"
+        },
+        {
+          "part": "vo/gt",
+          "name": "スズキユウスケ"
+        },
+        {
+          "part": "ba/cho",
+          "name": "ゆっきー"
+        }
+      ]
+    } },
+  {"id": "alstake", "name": "アルステイク", "url": "https://alstake.com/",
+    "profile": {
+      "photo": "https://ryzm.imgee.io/sites/05269bf0-f7d4-4499-9990-b93c0deeee93/images/762e6dda-9647-447d-8fd2-cde8662227dc?auto=compress,format",
+      "source": "https://alstake.com/biography",
+      "members": [
+        {
+          "part": "Vo.Gt",
+          "name": "ひだかよしあき"
+        },
+        {
+          "part": "Ba.Cho",
+          "name": "のん"
+        },
+        {
+          "part": "Dr.Cho",
+          "name": "あむ"
+        }
+      ]
+    } },
+  {"id": "cutiestreet", "name": "CUTIE STREET", "url": "https://cutiestreet.asobisystem.com/",
     "profile": {
       "photo": "https://cutiestreet.asobisystem.com/static/fcopen/contents/top_image/1351/0b88bf904cb30090f47eed595863d38c.jpeg",
       "source": "https://cutiestreet.asobisystem.com/news/2",

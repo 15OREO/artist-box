@@ -274,3 +274,20 @@ body.sheet-open { overflow: hidden; }
 }
 .member .m-name { margin-top: 6px; font-weight: 700; font-size: 14px; }
 .member .m-note { font-size: 11px; color: var(--sub); }
+.member .m-part { font-size: 12px; font-weight: 700; color: var(--artist); }
+.ltr-label { margin-top: 12px; font-size: 12px; font-weight: 700; color: var(--sub); }
+.member-row {
+  list-style: none; margin: 6px 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 8px;
+}
+.member-row li {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 10px 4px; border-radius: 12px; background: var(--card, #fff);
+  border-top: 3px solid var(--artist); text-align: center;
+}
+.member-row .m-num {
+  width: 20px; height: 20px; border-radius: 50%; background: var(--artist); color: #fff;
+  font-size: 12px; font-weight: 700; line-height: 20px;
+}
+.member-row .m-name { font-weight: 700; font-size: 14px; }
+.member-row .m-part { font-size: 11px; color: var(--sub); }

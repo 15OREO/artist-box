@@ -259,14 +259,21 @@ function showProfile(id) {
   $("#profile-title").textContent = a.name;
   $("#profile-body").innerHTML = `
     ${p.photo ? `<img class="group-photo" src="${esc(p.photo)}" alt="${esc(a.name)} アーティスト写真" loading="lazy">` : ""}
-    <ul class="member-grid">
+    ${p.ltr ? `<div class="ltr-label">写真 左から</div>` : ""}
+    ${p.members.some((m) => m.img)
+      ? `<ul class="member-grid">
       ${p.members.map((m) => `
         <li class="member" style="--artist:${esc(a.color)}">
           <img src="${esc(m.img)}" alt="${esc(m.name)}" loading="lazy">
           <div class="m-name">${esc(m.name)}</div>
+          ${m.part ? `<div class="m-part">${esc(m.part)}</div>` : ""}
           ${m.note ? `<div class="m-note">${esc(m.note)}</div>` : ""}
         </li>`).join("")}
-    </ul>
+    </ul>`
+      : `<ol class="member-row" style="--artist:${esc(a.color)}">
+      ${p.members.map((m, i) => `
+        <li>${p.ltr ? `<span class="m-num">${i + 1}</span>` : ""}<span class="m-name">${esc(m.name)}</span>${m.part ? `<span class="m-part">${esc(m.part)}</span>` : ""}</li>`).join("")}
+    </ol>`}
     <p class="hint">写真・名前は<a href="${esc(p.source || a.url)}" target="_blank" rel="noopener">公式サイトのプロフィール</a>から表示しています。</p>`;
   $("#profile").hidden = false;
   $("#profile").scrollTop = 0;
