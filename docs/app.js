@@ -379,8 +379,8 @@ function icsFor(e) {
   }
   const text = (s) => String(s || "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/[,;]/g, (c) => "\\" + c);
   return [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//shutsuen-matome//JP", "BEGIN:VEVENT",
-    `UID:${e.id}@shutsuen-matome`,
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//artist-box//JP", "BEGIN:VEVENT",
+    `UID:${e.id}@artist-box`,
     start, end,
     `SUMMARY:${text(`[${TYPES[e.type] ?? ""}] ${artistName(e.artistId)} ${e.title}`)}`,
     e.venue ? `LOCATION:${text(e.venue)}` : "",
