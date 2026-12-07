@@ -7,5 +7,51 @@
   { "id": "saucydog", "name": "Saucy Dog", "url": "https://saucydog.jp/" },
   { "id": "orangespinycrab", "name": "オレンジスパイニクラブ", "url": "https://orangespinycrab.com/" },
   { "id": "alstake", "name": "アルステイク", "url": "https://alstake.com/" },
-  { "id": "cutiestreet", "name": "CUTIE STREET", "url": "https://cutiestreet.asobisystem.com/" }
+  { "id": "cutiestreet", "name": "CUTIE STREET", "url": "https://cutiestreet.asobisystem.com/",
+    "profile": {
+      "photo": "https://cutiestreet.asobisystem.com/static/fcopen/contents/top_image/1351/0b88bf904cb30090f47eed595863d38c.jpeg",
+      "source": "https://cutiestreet.asobisystem.com/news/2",
+      "members": [
+        {
+          "name": "古澤里紗",
+          "note": "誕生日 2000/11/8",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/c379dc0d076f17997ede9e3ab1e305b8.jpg"
+        },
+        {
+          "name": "佐野愛花",
+          "note": "誕生日 2000/11/26",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/917ec30078b2f8ddf7f1caba3af21159.jpg"
+        },
+        {
+          "name": "板倉可奈",
+          "note": "誕生日 2001/11/11",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/ab82b5e721a994aadf0d715a14120290.jpg"
+        },
+        {
+          "name": "増田彩乃",
+          "note": "誕生日 2003/5/26",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/1309166a70964a2bce00efb031d806a2.jpg"
+        },
+        {
+          "name": "川本笑瑠",
+          "note": "誕生日 2002/4/22",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/8655ada4f29eed33cbe90efda51cff23.jpg"
+        },
+        {
+          "name": "梅田みゆ",
+          "note": "誕生日 2004/9/13",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/c0df5a7240ce320a3f11b922151da8bf.jpg"
+        },
+        {
+          "name": "真鍋凪咲",
+          "note": "誕生日 2004/6/28",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/1e156f98b2620260db2d4d7c274aa635.jpg"
+        },
+        {
+          "name": "桜庭遥花",
+          "note": "誕生日 2006/1/29",
+          "img": "https://cutiestreet.asobisystem.com/static/fcopen/contents/information/1351/3cc3c9cb6d6d7684b049db554553bff7.jpg"
+        }
+      ]
+    } }
 ]

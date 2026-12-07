@@ -258,3 +258,19 @@ body.sheet-open { overflow: hidden; }
 @media (prefers-color-scheme: dark) {
   .date.deadline { background: #3a1f1b; }
 }
+
+/* ---- メンバー紹介(試作) ---- */
+.member-btn { margin-top: 8px; font-size: 13px; padding: 6px 12px; }
+#profile-body { max-width: 640px; margin: 0 auto; padding: 12px 16px 0; }
+.group-photo { display: block; width: 100%; border-radius: 12px; background: var(--card, #eee); }
+.member-grid {
+  list-style: none; margin: 14px 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 12px 10px;
+}
+.member { text-align: center; }
+.member img {
+  width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 15%;
+  border-radius: 50%; box-shadow: 0 0 0 3px var(--artist); background: #ddd;
+}
+.member .m-name { margin-top: 6px; font-weight: 700; font-size: 14px; }
+.member .m-note { font-size: 11px; color: var(--sub); }

@@ -188,6 +188,7 @@ function renderArtists() {
           <div class="info">
             <div class="name"><i class="dot" style="--artist:${esc(a.color)}"></i>${esc(a.name)}</div>
             <div class="sub">これからの予定 ${counts[a.id] || 0}件 ・ <a href="${esc(a.url)}" target="_blank" rel="noopener">公式サイト</a></div>
+            ${a.profile ? `<button class="btn member-btn" data-profile="${esc(a.id)}">👥 メンバーを見る</button>` : ""}
             ${warn}
           </div>
           <label class="switch" aria-label="${esc(a.name)}を表示">
@@ -248,6 +249,32 @@ function showTickets() {
   $("#tickets").hidden = false;
   document.body.classList.add("sheet-open");
   return true;
+}
+
+// ---- メンバー紹介(試作) ----
+function showProfile(id) {
+  const a = state.artists.find((x) => x.id === id);
+  if (!a || !a.profile) return;
+  const p = a.profile;
+  $("#profile-title").textContent = a.name;
+  $("#profile-body").innerHTML = `
+    ${p.photo ? `<img class="group-photo" src="${esc(p.photo)}" alt="${esc(a.name)} アーティスト写真" loading="lazy">` : ""}
+    <ul class="member-grid">
+      ${p.members.map((m) => `
+        <li class="member" style="--artist:${esc(a.color)}">
+          <img src="${esc(m.img)}" alt="${esc(m.name)}" loading="lazy">
+          <div class="m-name">${esc(m.name)}</div>
+          ${m.note ? `<div class="m-note">${esc(m.note)}</div>` : ""}
+        </li>`).join("")}
+    </ul>
+    <p class="hint">写真・名前は<a href="${esc(p.source || a.url)}" target="_blank" rel="noopener">公式サイトのプロフィール</a>から表示しています。</p>`;
+  $("#profile").hidden = false;
+  $("#profile").scrollTop = 0;
+  document.body.classList.add("sheet-open");
+}
+function closeProfile() {
+  $("#profile").hidden = true;
+  if ($("#tickets").hidden) document.body.classList.remove("sheet-open");
 }
 
 function closeTickets() {
@@ -403,7 +430,11 @@ function downloadIcs(e) {
 document.addEventListener("click", (ev) => {
   const t = ev.target.closest("button, a, article.card, input");
   if (!t) return;
-  if (t.matches("[data-close-tickets]")) {
+  if (t.matches("[data-close-profile]")) {
+    closeProfile();
+  } else if (t.matches("[data-profile]")) {
+    showProfile(t.dataset.profile);
+  } else if (t.matches("[data-close-tickets]")) {
     closeTickets();
   } else if (t.matches("[data-open-tickets]")) {
     showTickets();
@@ -468,6 +499,7 @@ $("#calendar").addEventListener("touchend", (ev) => {
 });
 
 document.addEventListener("keydown", (ev) => {
+  if (ev.key === "Escape" && !$("#profile").hidden) return closeProfile();
   if (ev.key === "Escape" && !$("#tickets").hidden) return closeTickets();
   if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches("article.card")) {
     ev.preventDefault();
