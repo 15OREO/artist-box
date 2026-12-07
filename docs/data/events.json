@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:18:12.000Z",
+  "updatedAt": "2026-12-07T14:59:44.000Z",
   "status": {
     "higedan": {
       "ok": true,
@@ -49,9 +49,9 @@
       "pages": 8,
       "message": ""
     },
-    "sleepingrices": {
+    "cutiestreet": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-07T14:59:44.000Z",
       "pages": 8,
       "message": ""
     }
@@ -154,6 +154,19 @@
       "venue": "東京 渋谷LOFT HEAVEN",
       "detail": "",
       "url": "https://alstake.com/live"
+    },
+    {
+      "id": "5311f971c053",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "NHK『うたコン』",
+      "date": "2026-12-08",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "421c5687c06f",
@@ -313,6 +326,19 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
+      "id": "340b561017c9",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. Christmas SESSION 2026 Day1",
+      "date": "2026-12-12",
+      "endDate": "",
+      "time": "OPEN 15:00 / START 17:00",
+      "venue": "東京 有明アリーナ",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46376",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "4d8fd92da474",
       "artistId": "saucydog",
       "type": "live",
@@ -360,6 +386,19 @@
       "detail": "",
       "url": "https://saucydog.jp/news/1/",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "122bb48dc977",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. Christmas SESSION 2026 Day2",
+      "date": "2026-12-13",
+      "endDate": "",
+      "time": "OPEN 14:00 / START 16:00",
+      "venue": "東京 有明アリーナ",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46375",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "2185e016a513",
@@ -410,6 +449,19 @@
       "url": "https://humpback.jp/contents/live"
     },
     {
+      "id": "8278d2e14675",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "TBSテレビ『CDTV ライブ！ライブ！クリスマスLOVE SONG Fes.』",
+      "date": "2026-12-14",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "525863d158d7",
       "artistId": "humpback",
       "type": "live",
@@ -456,18 +508,6 @@
       "venue": "TOKYO ARIAKE ARENA(東京)",
       "detail": "ワンマン",
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
-    },
-    {
-      "id": "77ddf96945b4",
-      "artistId": "sleepingrices",
-      "type": "live",
-      "title": "TALTOナイト -EXTRA-",
-      "date": "2026-12-16",
-      "endDate": "",
-      "time": "開場 18:00 / 開演 19:00",
-      "venue": "shibuya eggman",
-      "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
     },
     {
       "id": "c0c2817f1188",
@@ -675,6 +715,19 @@
       "url": "https://alstake.com/live"
     },
     {
+      "id": "471c3b61df9b",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "テレビ朝日『ミュージックステーション SUPERLIVE 2026』",
+      "date": "2026-12-25",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "d45eaebd9335",
       "artistId": "humpback",
       "type": "live",
@@ -697,6 +750,19 @@
       "venue": "インテックス大阪",
       "detail": "",
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
+    },
+    {
+      "id": "799838b647fe",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "COUNTDOWN JAPAN 26/27",
+      "date": "2026-12-27",
+      "endDate": "",
+      "time": "",
+      "venue": "幕張メッセ国際展示場1〜11ホール・イベントホール",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "923f2f93c7c7",
@@ -747,6 +813,19 @@
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
     },
     {
+      "id": "fd658cbf023f",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "TBSテレビ『第68回 輝く！日本レコード大賞』",
+      "date": "2026-12-30",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "5d9103fe02bf",
       "artistId": "equallove",
       "type": "tv",
@@ -771,6 +850,32 @@
       "url": "https://humpback.jp/contents/live"
     },
     {
+      "id": "38c318197464",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "第77回 NHK紅白歌合戦",
+      "date": "2026-12-31",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "09211ae37b56",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "SDGs推進 TGC しずおか 2027",
+      "date": "2027-01-09",
+      "endDate": "",
+      "time": "",
+      "venue": "静岡 ツインメッセ静岡 北館大展示会",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/47476",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "ad5d4b180933",
       "artistId": "alstake",
       "type": "live",
@@ -781,6 +886,19 @@
       "venue": "愛知 DIAMOND HALLほか",
       "detail": "",
       "url": "https://alstake.com/live"
+    },
+    {
+      "id": "394518a2d6a3",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. COLLECTION SHIZUOKA 2027 produced by TGC",
+      "date": "2027-01-10",
+      "endDate": "",
+      "time": "OPEN 12:00 / START 14:00",
+      "venue": "静岡 ツインメッセ静岡 北館大展示場",
+      "detail": "出演:FRUITS ZIPPER / CANDY TUNE / SWEET STEADY / CUTIE STREET / MORE STAR ほか",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/47607",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "fc3da320c064",
@@ -818,18 +936,6 @@
       "venue": "日本ガイシホール(愛知)",
       "detail": "ワンマン",
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
-    },
-    {
-      "id": "cf909587fd52",
-      "artistId": "sleepingrices",
-      "type": "live",
-      "title": "one-man tour「とは？」",
-      "date": "2027-01-17",
-      "endDate": "",
-      "time": "開場 16:30 / 開演 17:00",
-      "venue": "岡山 LIVEHOUSE image",
-      "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
     },
     {
       "id": "e7b8cba8972a",
@@ -892,6 +998,19 @@
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
     },
     {
+      "id": "76da77809f81",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "CUTIE STREET Live in Korea 2027 WINTER",
+      "date": "2027-01-23",
+      "endDate": "",
+      "time": "",
+      "venue": "韓国 KINTEX Hall 9A",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/42855",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "92f35111e5a6",
       "artistId": "alstake",
       "type": "live",
@@ -904,18 +1023,6 @@
       "url": "https://alstake.com/live"
     },
     {
-      "id": "a9886e783ebb",
-      "artistId": "sleepingrices",
-      "type": "live",
-      "title": "one-man tour「とは？」",
-      "date": "2027-01-24",
-      "endDate": "",
-      "time": "開場 16:30 / 開演 17:00",
-      "venue": "北海道 SPiCE SAPPORO",
-      "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
-    },
-    {
       "id": "ebc4473a9137",
       "artistId": "alstake",
       "type": "live",
@@ -926,6 +1033,19 @@
       "venue": "福岡CB",
       "detail": "",
       "url": "https://alstake.com/live"
+    },
+    {
+      "id": "1274554658ff",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "桜庭遥花 生誕祭 2027",
+      "date": "2027-01-29",
+      "endDate": "",
+      "time": "OPEN 17:30 / START 19:00",
+      "venue": "SGCホール有明",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46962",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "7f4afc184d4f",
@@ -952,6 +1072,19 @@
       "url": "https://alstake.com/live"
     },
     {
+      "id": "7e5f6bf592c4",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-01-30",
+      "endDate": "",
+      "time": "OPEN 15:00 / START 17:00",
+      "venue": "宮城 セキスイハイムスーパーアリーナ",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46247",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "e345b7201911",
       "artistId": "humpback",
       "type": "live",
@@ -976,6 +1109,19 @@
       "url": "https://alstake.com/live"
     },
     {
+      "id": "abced6a13e00",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-01-31",
+      "endDate": "",
+      "time": "OPEN 14:00 / START 16:00",
+      "venue": "宮城 セキスイハイムスーパーアリーナ",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46315",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "9a21c3cf0380",
       "artistId": "alstake",
       "type": "live",
@@ -988,40 +1134,56 @@
       "url": "https://alstake.com/live"
     },
     {
-      "id": "a38a61f09c61",
-      "artistId": "sleepingrices",
+      "id": "a59e3dd3540a",
+      "artistId": "cutiestreet",
       "type": "live",
-      "title": "one-man tour「とは？」",
-      "date": "2027-02-07",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-02-13",
       "endDate": "",
-      "time": "開場 16:30 / 開演 17:00",
-      "venue": "愛知 名古屋JAMMIN’",
+      "time": "OPEN 15:00 / START 17:00",
+      "venue": "神奈川 Kアリーナ横浜",
       "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46316",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
-      "id": "a70692ba9a89",
-      "artistId": "sleepingrices",
+      "id": "1edc28bb633b",
+      "artistId": "cutiestreet",
       "type": "live",
-      "title": "one-man tour「とは？」",
-      "date": "2027-02-11",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-02-14",
       "endDate": "",
-      "time": "開場 16:30 / 開演 17:00",
-      "venue": "大阪 Music Club JANUS",
+      "time": "OPEN 14:00 / START 16:00",
+      "venue": "神奈川 Kアリーナ横浜",
       "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46317",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
-      "id": "96efebf4a494",
-      "artistId": "sleepingrices",
+      "id": "b93125271f41",
+      "artistId": "cutiestreet",
       "type": "live",
-      "title": "RECOFES.2027",
-      "date": "2027-02-23",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-02-20",
       "endDate": "",
-      "time": "",
-      "venue": "東京国際フォーラム ホールA",
+      "time": "OPEN 15:00 / START 17:00",
+      "venue": "愛知 IGアリーナ",
       "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46318",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "0b771fbb4030",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-02-21",
+      "endDate": "",
+      "time": "OPEN 14:00 / START 16:00",
+      "venue": "愛知 IGアリーナ",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46319",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "238dbbb90856",
@@ -1061,28 +1223,30 @@
       "url": "https://equal-love.jp/feature/specialsite_tokyodomeconcert"
     },
     {
-      "id": "b6e1630d58bd",
-      "artistId": "sleepingrices",
+      "id": "56ae8e6ec054",
+      "artistId": "cutiestreet",
       "type": "live",
-      "title": "one-man tour「とは？」",
-      "date": "2027-02-26",
+      "title": "ユニ春！ライブ 2027",
+      "date": "2027-02-27",
       "endDate": "",
-      "time": "開場 18:30 / 開演 19:00",
-      "venue": "福岡 BEAT STATION",
-      "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
+      "time": "",
+      "venue": "大阪 ユニバーサル・スタジオ・ジャパン",
+      "detail": "12/23(水)18:00からFC会員限定の先行受付",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48193",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
-      "id": "5db8c3c39309",
-      "artistId": "sleepingrices",
+      "id": "5309bcdf6676",
+      "artistId": "cutiestreet",
       "type": "live",
-      "title": "one-man tour「とは？」",
-      "date": "2027-03-01",
+      "title": "ASOBIEXPO HAWAII 2027 - Japanese Pop Culture Experience",
+      "date": "2027-03-08",
       "endDate": "",
-      "time": "開場 18:00 / 開演 19:00",
-      "venue": "東京 Zepp Shinjuku(TOKYO)",
+      "time": "",
+      "venue": "ハワイ TOM MOFFATT WAIKIKI SHELL",
       "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/43881",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "2a695184d5c3",
@@ -1124,6 +1288,19 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
+      "id": "7ad362f9b140",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "GENERATIONS TWO MAN LIVE 2027 \"OFF WE GO!!\"",
+      "date": "2027-03-17",
+      "endDate": "",
+      "time": "OPEN 17:30 / START 18:30",
+      "venue": "Zepp Haneda (TOKYO)",
+      "detail": "GENERATIONS / CUTIE STREET(2マン)",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/47809",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "709eb56f0e16",
       "artistId": "alstake",
       "type": "live",
@@ -1135,6 +1312,32 @@
       "detail": "ワンマンツアー",
       "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "1b94aa5a9713",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-03-20",
+      "endDate": "",
+      "time": "OPEN 15:00 / START 17:00",
+      "venue": "兵庫 GLION ARENA KOBE",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46320",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "657e32e9e3b3",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-03-21",
+      "endDate": "",
+      "time": "OPEN 14:00 / START 16:00",
+      "venue": "兵庫 GLION ARENA KOBE",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46321",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "63e1c3f89841",
@@ -1201,16 +1404,30 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
-      "id": "019bc5e27621",
-      "artistId": "sleepingrices",
+      "id": "c7c4b46ed294",
+      "artistId": "cutiestreet",
       "type": "live",
-      "title": "Brewin’ Groove Festival 2027",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
+      "date": "2027-04-03",
+      "endDate": "",
+      "time": "OPEN 15:00 / START 17:00",
+      "venue": "福岡 マリンメッセ福岡A館",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46322",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "2a6b3fd73242",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "KAWAII LAB. 5th ANNIVERSARY TOUR",
       "date": "2027-04-04",
       "endDate": "",
-      "time": "",
-      "venue": "東京",
+      "time": "OPEN 14:00 / START 16:00",
+      "venue": "福岡 マリンメッセ福岡A館",
       "detail": "",
-      "url": "https://sleeping-rices.com/schedule/"
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/46323",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "370721eaeee4",
@@ -1330,6 +1547,19 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
+      "id": "d7f9acb87cf0",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "CUTIE STREET 1st ASIA TOUR 2027",
+      "date": "2027-04-24",
+      "endDate": "",
+      "time": "",
+      "venue": "神奈川 ぴあアリーナMM",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48079",
+      "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
       "id": "8dfbfbbd7484",
       "artistId": "alstake",
       "type": "live",
@@ -1354,6 +1584,19 @@
       "detail": "ワンマンツアー",
       "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "48f62dcc4cdc",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "CUTIE STREET 1st ASIA TOUR 2027",
+      "date": "2027-05-09",
+      "endDate": "",
+      "time": "",
+      "venue": "台北 Zepp New Taipei",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48080",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "91a4e00a67f0",
@@ -1471,6 +1714,19 @@
       "detail": "ワンマンツアー",
       "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "efec8df1563b",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "CUTIE STREET 1st ASIA TOUR 2027",
+      "date": "2027-05-22",
+      "endDate": "",
+      "time": "",
+      "venue": "香港(会場未定)",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48081",
+      "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
       "id": "c2c7d43f28c5",

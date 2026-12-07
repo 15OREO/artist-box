@@ -30,5 +30,10 @@ Claude APIキーは使わない方針。GitHub Actions の `update-schedule` は
 3. `docs/sw.js` は変更不要(データはネットワーク優先で読む)。アプリ本体を変えたときだけ `VERSION` を上げる
 4. コミットして push → 1〜2分で Pages に反映
 
+## サイトごとの注意
+- CUTIE STREET(cutiestreet.asobisystem.com): スケジュール一覧は今月分しか出ないので、翌月以降は
+  `https://cutiestreet.asobisystem.com/live_information/schedule/list/?viewMode=default&year=YYYY&month=MM` を半年先まで読む。
+  時間・会場は `live_information/detail/<番号>` に、受付期間は `news/detail/<番号>` のお知らせに書かれている
+
 ## アーティストの追加
 `docs/data/artists.json` に `{ "id", "name", "url" }` を追加。トップから辿れない予定ページは `extraUrls` に入れる。
