@@ -1,57 +1,57 @@
 {
-  "updatedAt": "2026-12-07T14:59:44.000Z",
+  "updatedAt": "2026-12-12T23:54:44.000Z",
   "status": {
     "higedan": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     },
     "backnumber": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     },
     "equallove": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     },
     "treasure": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     },
     "humpback": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     },
     "saucydog": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     },
     "orangespinycrab": {
       "ok": true,
-      "checkedAt": "2026-12-06T15:43:55.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 3,
       "message": ""
     },
     "alstake": {
       "ok": true,
-      "checkedAt": "2026-12-06T16:18:12.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     },
     "cutiestreet": {
       "ok": true,
-      "checkedAt": "2026-12-07T14:59:44.000Z",
+      "checkedAt": "2026-12-12T23:54:44.000Z",
       "pages": 8,
       "message": ""
     }
@@ -265,6 +265,19 @@
       "url": "https://alstake.com/live"
     },
     {
+      "id": "2f30ff423a8c",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "sweet 1月号",
+      "date": "2026-12-11",
+      "endDate": "",
+      "time": "",
+      "venue": "宝島社",
+      "detail": "髙松瞳が掲載",
+      "url": "https://equal-love.jp/schedule/detail/12547",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "c91208c90538",
       "artistId": "equallove",
       "type": "tv",
@@ -283,7 +296,7 @@
       "title": "1億人の大質問!?笑ってコラえて！",
       "date": "2026-12-12",
       "endDate": "",
-      "time": "",
+      "time": "19:56〜20:54",
       "venue": "日本テレビ系",
       "detail": "出演:齋藤樹愛羅",
       "url": "https://equal-love.jp/schedule"
@@ -295,7 +308,7 @@
       "title": "Venue101",
       "date": "2026-12-12",
       "endDate": "",
-      "time": "",
+      "time": "23:00〜23:30",
       "venue": "NHK総合",
       "detail": "出演:＝LOVE",
       "url": "https://equal-love.jp/schedule"
@@ -419,7 +432,7 @@
       "title": "CDTVライブ！ライブ！クリスマス LOVE SONG Fes.",
       "date": "2026-12-14",
       "endDate": "",
-      "time": "",
+      "time": "18:30〜21:30",
       "venue": "TBS系",
       "detail": "出演:＝LOVE",
       "url": "https://equal-love.jp/schedule"
@@ -443,7 +456,7 @@
       "title": "Hump Back pre. “ハンプバック道場” 郷里の回",
       "date": "2026-12-14",
       "endDate": "",
-      "time": "",
+      "time": "開場 18:30 / 開演 19:00",
       "venue": "心斎橋BRONZE",
       "detail": "SOLD OUT",
       "url": "https://humpback.jp/contents/live"
@@ -455,7 +468,7 @@
       "title": "TBSテレビ『CDTV ライブ！ライブ！クリスマスLOVE SONG Fes.』",
       "date": "2026-12-14",
       "endDate": "",
-      "time": "",
+      "time": "18:30〜21:30",
       "venue": "",
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
@@ -468,7 +481,7 @@
       "title": "Hump Back pre. “ハンプバック道場” 郷里の回",
       "date": "2026-12-15",
       "endDate": "",
-      "time": "",
+      "time": "開場 18:30 / 開演 19:00",
       "venue": "心斎橋BRONZE",
       "detail": "SOLD OUT",
       "url": "https://humpback.jp/contents/live"
@@ -508,6 +521,19 @@
       "venue": "TOKYO ARIAKE ARENA(東京)",
       "detail": "ワンマン",
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
+    },
+    {
+      "id": "823e0bc8fe61",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "TBSテレビ『ニンゲン観察バラエティ モニタリング』",
+      "date": "2026-12-17",
+      "endDate": "",
+      "time": "18:30〜",
+      "venue": "TBS",
+      "detail": "メンバー全員で「透明カラオケBOX 年間王者決定戦」にサプライズ登場。川本笑瑠・古澤里紗・梅田みゆがスタジオ出演",
+      "url": "https://cutiestreet.asobisystem.com/news/detail/99248",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "c0c2817f1188",
@@ -569,6 +595,19 @@
       "venue": "Zepp Shinjuku",
       "detail": "",
       "url": "https://orangespinycrab.com/live/"
+    },
+    {
+      "id": "4328e965cb51",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "PITARI",
+      "date": "2026-12-19",
+      "endDate": "",
+      "time": "13:30〜15:00",
+      "venue": "フジテレビ",
+      "detail": "野口衣織が出演",
+      "url": "https://equal-love.jp/schedule/detail/12536",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "7ec047ede09b",
@@ -667,6 +706,32 @@
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
     },
     {
+      "id": "45b6d66f5154",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "くりぃむクイズ ミラクル9",
+      "date": "2026-12-23",
+      "endDate": "",
+      "time": "19:00〜21:54",
+      "venue": "テレビ朝日系",
+      "detail": "音嶋莉沙、瀧脇笙古が出演",
+      "url": "https://equal-love.jp/schedule/detail/12531",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "5ef4242a38cb",
+      "artistId": "treasure",
+      "type": "other",
+      "title": "宝島社「smart」2月号",
+      "date": "2026-12-24",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "YOSHI・ASAHI・HARUTOが表紙",
+      "url": "https://ygex.jp/treasure/news/detail.php?id=1137348",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "5b3113e8b268",
       "artistId": "backnumber",
       "type": "tv",
@@ -721,7 +786,7 @@
       "title": "テレビ朝日『ミュージックステーション SUPERLIVE 2026』",
       "date": "2026-12-25",
       "endDate": "",
-      "time": "",
+      "time": "16:30〜23:10",
       "venue": "",
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
@@ -734,7 +799,7 @@
       "title": "FM802 ROCK FESTIVAL RADIO CRAZY 2026",
       "date": "2026-12-26",
       "endDate": "",
-      "time": "",
+      "time": "開場 10:00 / 開演 11:00",
       "venue": "インテックス大阪",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
@@ -801,6 +866,19 @@
       "url": "https://humpback.jp/contents/live"
     },
     {
+      "id": "6f56663e6333",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "発表！今年イチバン聴いた歌〜年間ミュージックアワード2026〜",
+      "date": "2026-12-28",
+      "endDate": "",
+      "time": "17:30〜22:54",
+      "venue": "日本テレビ系",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12529",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "568750766c54",
       "artistId": "saucydog",
       "type": "live",
@@ -819,11 +897,24 @@
       "title": "TBSテレビ『第68回 輝く！日本レコード大賞』",
       "date": "2026-12-30",
       "endDate": "",
-      "time": "",
+      "time": "17:30〜22:00",
       "venue": "",
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "8cf38d7421a5",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "第68回 輝く！日本レコード大賞",
+      "date": "2026-12-30",
+      "endDate": "",
+      "time": "17:30〜22:00",
+      "venue": "TBS系",
+      "detail": "優秀作品賞を受賞した『恋、はじめました。』を披露",
+      "url": "https://equal-love.jp/schedule/detail/12540",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "5d9103fe02bf",
@@ -861,6 +952,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "06ab5f935eea",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "TVアニメ「雑用付与術師が自分の最強に気付くまで」放送開始",
+      "date": "2027-01-04",
+      "endDate": "",
+      "time": "22:00〜",
+      "venue": "TOKYO MXほか",
+      "detail": "野口衣織がラウラ役で出演。Netflixほかで配信",
+      "url": "https://equal-love.jp/news/detail/12524",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "09211ae37b56",
@@ -938,6 +1042,32 @@
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
     },
     {
+      "id": "6abd8928c1ad",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "りょたち弾き語り企画「好きな人と歌うだけ」(ひだかよしあき弾き語り)",
+      "date": "2027-01-14",
+      "endDate": "",
+      "time": "OPEN 18:30 / START 19:00",
+      "venue": "東京 Spotify O-Crest",
+      "detail": "ADV ¥5,000 +1Drink order",
+      "url": "https://alstake.com/live",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "a5b1c3237f18",
+      "artistId": "cutiestreet",
+      "type": "other",
+      "title": "『ぴあMUSIC COMPLEX(PMC)Vol.42』",
+      "date": "2027-01-14",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "CUTIE STREETが表紙＆大特集",
+      "url": "https://cutiestreet.asobisystem.com/news/detail/99431",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "e7b8cba8972a",
       "artistId": "equallove",
       "type": "live",
@@ -980,8 +1110,8 @@
       "title": "Hump Back pre. “HELLO ANEW TOUR” 2026-2027",
       "date": "2027-01-23",
       "endDate": "",
-      "time": "",
-      "venue": "KOREA(SEOUL)",
+      "time": "18:00(KST)",
+      "venue": "YES24 LIVE HALL (SEOUL, KOREA)",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
     },
@@ -1054,7 +1184,7 @@
       "title": "go!go!vanillas presents「ぼくらのタイマン上等ツアー」",
       "date": "2027-01-30",
       "endDate": "",
-      "time": "",
+      "time": "開場 16:00 / 開演 17:00",
       "venue": "Zepp Haneda",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
@@ -1091,7 +1221,7 @@
       "title": "ROCK or LIVE！-ロックお笑い部- ひめじスペシャル",
       "date": "2027-01-31",
       "endDate": "",
-      "time": "",
+      "time": "開場 12:50 / 開演 14:00",
       "venue": "大和工業アリーナ姫路",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
@@ -1134,6 +1264,32 @@
       "url": "https://alstake.com/live"
     },
     {
+      "id": "d2a9de63afb0",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "171対バンツアー「JAPAN TOUR from 171」",
+      "date": "2027-02-06",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:00",
+      "venue": "高松DIME",
+      "detail": "出演: 171 / Hump Back",
+      "url": "https://humpback.jp/contents/1114207",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "b68ca5e5da1a",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "Match Vox 22nd anniversary-HumpMAP-",
+      "date": "2027-02-12",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "八王子Match Vox",
+      "detail": "出演: Hump Back / INKYMAP",
+      "url": "https://humpback.jp/contents/1127588",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "a59e3dd3540a",
       "artistId": "cutiestreet",
       "type": "live",
@@ -1158,6 +1314,32 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/46317",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "a71e32319367",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "CHO VERY GOOD!(弾き語り)",
+      "date": "2027-02-16",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "新宿red cloth",
+      "detail": "出演: トモフスキー / 林萌々子(Hump Back)",
+      "url": "https://humpback.jp/contents/1133343",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "b38cc2442659",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "板歯目 pre.「居合」",
+      "date": "2027-02-18",
+      "endDate": "",
+      "time": "開場 18:30 / 開演 19:00",
+      "venue": "心斎橋ANIMA",
+      "detail": "出演: 板歯目 / Hump Back",
+      "url": "https://humpback.jp/contents/1133355",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "b93125271f41",
@@ -1186,6 +1368,19 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "80b2f304a12d",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "四星球企画「ふざけてナイト」(弾き語り)",
+      "date": "2027-02-21",
+      "endDate": "",
+      "time": "開場 9:00 / 開演 10:00",
+      "venue": "BOAT RACE鳴門",
+      "detail": "",
+      "url": "https://humpback.jp/contents/1118171",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "238dbbb90856",
       "artistId": "saucydog",
       "type": "live",
@@ -1197,6 +1392,19 @@
       "detail": "石原が出演",
       "url": "https://saucydog.jp/news/1/",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "b83dbc4d4aed",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "The Ravens LIVE TOUR 共鳴夜光",
+      "date": "2027-02-23",
+      "endDate": "",
+      "time": "開場 17:00 / 開演 18:00",
+      "venue": "DRUM LOGOS",
+      "detail": "出演: The Ravens / ROTTENGRAFFTY / Hump Back",
+      "url": "https://humpback.jp/contents/1131659",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "c60e3b54fc52",
@@ -1327,6 +1535,19 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "0d8b6ce6587a",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "2027 大港開唱 MEGAPORT Festival",
+      "date": "2027-03-20",
+      "endDate": "",
+      "time": "",
+      "venue": "台湾・高雄駁二藝術特區",
+      "detail": "3/20・3/21開催",
+      "url": "https://humpback.jp/contents/1129282",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "657e32e9e3b3",
       "artistId": "cutiestreet",
       "type": "live",
@@ -1338,6 +1559,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/46321",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "8c3e74734fee",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "2027 大港開唱 MEGAPORT Festival",
+      "date": "2027-03-21",
+      "endDate": "",
+      "time": "",
+      "venue": "台湾・高雄駁二藝術特區",
+      "detail": "3/20・3/21開催",
+      "url": "https://humpback.jp/contents/1129283",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "63e1c3f89841",
@@ -1378,6 +1612,32 @@
       "url": "https://orangespinycrab.com/live/"
     },
     {
+      "id": "f864d6d30eba",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "Hump Back pre. “ACHATTERS 2027”",
+      "date": "2027-03-27",
+      "endDate": "",
+      "time": "開場 13:00 / 開演 14:00",
+      "venue": "大阪城音楽堂",
+      "detail": "終演予定20:00。出演者は後日発表",
+      "url": "https://humpback.jp/contents/1129909",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "c201ce1c22cd",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "Hump Back pre. “ACHATTERS 2027”",
+      "date": "2027-03-28",
+      "endDate": "",
+      "time": "開場 13:00 / 開演 14:00",
+      "venue": "大阪城音楽堂",
+      "detail": "終演予定20:00。出演者は後日発表",
+      "url": "https://humpback.jp/contents/1130244",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "cbd023029ba7",
       "artistId": "saucydog",
       "type": "live",
@@ -1402,6 +1662,19 @@
       "detail": "Series 1 ライブハウス編1",
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "c789409a087c",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "Dizzy Sunfist \"OUR DREAM IS NOT DEAD\" TOUR 2027",
+      "date": "2027-04-02",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 18:45",
+      "venue": "京都MUSE",
+      "detail": "",
+      "url": "https://humpback.jp/contents/1115534",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "c7c4b46ed294",
@@ -1508,6 +1781,19 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
+      "id": "c69d70878a45",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "ぴあふぇす in OKINAWA 2027〜琉球海遊祭〜",
+      "date": "2027-04-17",
+      "endDate": "",
+      "time": "",
+      "venue": "沖縄 AECオープンエアーシアターぎのわん",
+      "detail": "チケット最速先行抽選受付中(〜12/21(月)23:59、ぴあ)",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48559",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
       "id": "f169979188f6",
       "artistId": "saucydog",
       "type": "live",
@@ -1558,6 +1844,58 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/48079",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "949878a2fa8a",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "TRIANGLE 2027",
+      "date": "2027-04-24",
+      "endDate": "",
+      "time": "開場 9:30 / 開演 10:45",
+      "venue": "福岡 シーサイドももち海浜公園 地行浜ビーチ内特設ステージ",
+      "detail": "4/24・4/25開催",
+      "url": "https://humpback.jp/contents/1129290",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "20aca91face2",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "ARABAKI ROCK FEST.27",
+      "date": "2027-04-24",
+      "endDate": "",
+      "time": "開場 9:30 / 開演 10:30",
+      "venue": "宮城 国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく",
+      "detail": "4/24・4/25開催",
+      "url": "https://humpback.jp/contents/1137430",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "f67470f4d650",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "TRIANGLE 2027",
+      "date": "2027-04-25",
+      "endDate": "",
+      "time": "開場 9:30 / 開演 10:45",
+      "venue": "福岡 シーサイドももち海浜公園 地行浜ビーチ内特設ステージ",
+      "detail": "4/24・4/25開催",
+      "url": "https://humpback.jp/contents/1129291",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "6c4b21c55eb5",
+      "artistId": "humpback",
+      "type": "live",
+      "title": "ARABAKI ROCK FEST.27",
+      "date": "2027-04-25",
+      "endDate": "",
+      "time": "開場 9:30 / 開演 10:30",
+      "venue": "宮城 国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく",
+      "detail": "4/24・4/25開催",
+      "url": "https://humpback.jp/contents/1137431",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "8dfbfbbd7484",
@@ -1944,9 +2282,9 @@
       "date": "2027-09-02",
       "endDate": "",
       "time": "",
-      "venue": "東京",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "豊洲PIT",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "f25a95a5821f",
@@ -1969,9 +2307,9 @@
       "date": "2027-09-03",
       "endDate": "",
       "time": "",
-      "venue": "東京",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "豊洲PIT",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "fae70ad1fd92",
@@ -1994,9 +2332,9 @@
       "date": "2027-09-10",
       "endDate": "",
       "time": "",
-      "venue": "北海道",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "Zepp Sapporo",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "23f472b82eba",
@@ -2006,9 +2344,9 @@
       "date": "2027-09-11",
       "endDate": "",
       "time": "",
-      "venue": "北海道",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "Zepp Sapporo",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "2113053b2215",
@@ -2044,9 +2382,9 @@
       "date": "2027-09-24",
       "endDate": "",
       "time": "",
-      "venue": "大阪",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "Zepp Osaka Bayside",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "d7ac4fe2f7e9",
@@ -2069,9 +2407,9 @@
       "date": "2027-09-25",
       "endDate": "",
       "time": "",
-      "venue": "大阪",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "Zepp Osaka Bayside",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "25bc34238c59",
@@ -2133,9 +2471,9 @@
       "date": "2027-10-09",
       "endDate": "",
       "time": "",
-      "venue": "山形",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "やまぎん県民ホール(山形県総合文化芸術館)",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "09425159598e",
@@ -2145,9 +2483,9 @@
       "date": "2027-10-10",
       "endDate": "",
       "time": "",
-      "venue": "山形",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "やまぎん県民ホール(山形県総合文化芸術館)",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "03f03d926d9b",
@@ -2170,9 +2508,9 @@
       "date": "2027-10-16",
       "endDate": "",
       "time": "",
-      "venue": "石川",
-      "detail": "FC会員限定ライブ",
-      "url": "https://backnumber.info/news/list/7?range=future_event_end_time&sort=asc&tag=live/event"
+      "venue": "本多の森 北電ホール",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362"
     },
     {
       "id": "acb07161e15b",
@@ -2186,6 +2524,19 @@
       "detail": "Series 3 ホール編",
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "1a770ba1ae2a",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【石川】",
+      "date": "2027-10-17",
+      "endDate": "",
+      "time": "",
+      "venue": "本多の森 北電ホール",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "b122ebbdb324",
@@ -2225,6 +2576,162 @@
       "detail": "Series 3 ホール編",
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "4707b1843c7d",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【山口】",
+      "date": "2027-10-30",
+      "endDate": "",
+      "time": "",
+      "venue": "KDDI維新ホール メインホール",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "919a3c35df27",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【山口】",
+      "date": "2027-10-31",
+      "endDate": "",
+      "time": "",
+      "venue": "KDDI維新ホール メインホール",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "e65b9b68c44c",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【千葉】",
+      "date": "2027-11-13",
+      "endDate": "",
+      "time": "",
+      "venue": "LaLa arena TOKYO-BAY",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "91e88e51e12b",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【千葉】",
+      "date": "2027-11-14",
+      "endDate": "",
+      "time": "",
+      "venue": "LaLa arena TOKYO-BAY",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "fed6b5059a81",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【愛知】",
+      "date": "2027-11-25",
+      "endDate": "",
+      "time": "",
+      "venue": "クロコくんホール(日本ガイシホール)",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "0d492761b977",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【愛知】",
+      "date": "2027-11-26",
+      "endDate": "",
+      "time": "",
+      "venue": "クロコくんホール(日本ガイシホール)",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "2a3ec09e12b5",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【福岡】",
+      "date": "2027-12-04",
+      "endDate": "",
+      "time": "",
+      "venue": "マリンメッセ福岡A館",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "1c01e727715d",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【福岡】",
+      "date": "2027-12-05",
+      "endDate": "",
+      "time": "",
+      "venue": "マリンメッセ福岡A館",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "6935ad97315b",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【香川】",
+      "date": "2027-12-11",
+      "endDate": "",
+      "time": "",
+      "venue": "あなぶきアリーナ香川",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "4e009f51292f",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【香川】",
+      "date": "2027-12-12",
+      "endDate": "",
+      "time": "",
+      "venue": "あなぶきアリーナ香川",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "315eb2750e9a",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【群馬】",
+      "date": "2027-12-25",
+      "endDate": "",
+      "time": "",
+      "venue": "Gメッセ群馬",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "d8af357abe80",
+      "artistId": "backnumber",
+      "type": "live",
+      "title": "fanclub tour 2027 “one room party vol.8”【群馬】",
+      "date": "2027-12-26",
+      "endDate": "",
+      "time": "",
+      "venue": "Gメッセ群馬",
+      "detail": "FC会員(one room gold key)限定ライブ",
+      "url": "https://backnumber.info/news/detail/400362",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     }
   ],
   "tickets": [
@@ -2242,17 +2749,17 @@
       "addedAt": "2026-12-06T17:30:00.000Z"
     },
     {
-      "id": "8847988e592f",
-      "artistId": "equallove",
-      "name": "FC会員 抽選先行",
-      "target": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」(2027/2/24・2/25 バンテリンドーム ナゴヤ)",
-      "start": "2026-12-05",
-      "startTime": "17:30",
-      "end": "2026-12-13",
+      "id": "c6ad7b46d75a",
+      "artistId": "humpback",
+      "name": "第四次オフィシャル先行",
+      "target": "板歯目 pre.「居合」(2027/2/18 心斎橋ANIMA)",
+      "start": "2026-12-01",
+      "startTime": "18:00",
+      "end": "2026-12-16",
       "endTime": "23:59",
-      "detail": "価格改定後の550円コースの会員が対象(440円コースの方はコース変更が必要)",
-      "url": "https://equal-love.jp/news/detail/12515",
-      "addedAt": "2026-12-06T17:30:00.000Z"
+      "detail": "イープラスで受付",
+      "url": "https://humpback.jp/contents/1133355",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
       "id": "922deb8224b6",
@@ -2266,6 +2773,45 @@
       "detail": "1月生誕祭メンバーを推しメン指定しているFC会員限定。550円コースの会員が対象",
       "url": "https://equal-love.jp/news/detail/12514",
       "addedAt": "2026-12-06T17:30:00.000Z"
+    },
+    {
+      "id": "8847988e592f",
+      "artistId": "equallove",
+      "name": "FC会員 抽選先行",
+      "target": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」(2027/2/24・2/25 バンテリンドーム ナゴヤ)",
+      "start": "2026-12-05",
+      "startTime": "17:30",
+      "end": "2026-12-13",
+      "endTime": "23:59",
+      "detail": "価格改定後の550円コースの会員が対象(440円コースの方はコース変更が必要)",
+      "url": "https://equal-love.jp/news/detail/12515",
+      "addedAt": "2026-12-06T17:30:00.000Z"
+    },
+    {
+      "id": "c86a8c6f396a",
+      "artistId": "equallove",
+      "name": "FC会員 抽選先行(特殊席・注釈付き一般席・ステージ見切れ席・ステージバック席)",
+      "target": "＝LOVE in TOKYO DOME「全ては＝LOVE」(2027/1/19・1/20 東京ドーム)",
+      "start": "2026-12-07",
+      "startTime": "18:00",
+      "end": "2026-12-13",
+      "endTime": "23:59",
+      "detail": "FC会員向け。価格改定後の550円コースの会員が対象。今回の受付限り",
+      "url": "https://equal-love.jp/news/detail/12517",
+      "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "fbdde9c9f255",
+      "artistId": "saucydog",
+      "name": "FC2次先行(series3)",
+      "target": "47都道府県 TOUR たどる Series 3 ホール編(2027年7月〜10月)",
+      "start": "2026-12-13",
+      "startTime": "12:00",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "detail": "サウシードッグオーナーズ会員対象。1人2枚まで申し込み可能",
+      "url": "https://saucydog.jp/feature/tadorutour2027",
+      "addedAt": "2026-12-12T23:54:44.000Z"
     }
   ]
 }
