@@ -1,57 +1,57 @@
 {
-  "updatedAt": "2026-12-12T23:54:44.000Z",
+  "updatedAt": "2026-12-19T23:46:31.000Z",
   "status": {
     "higedan": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     },
     "backnumber": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     },
     "equallove": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     },
     "treasure": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     },
     "humpback": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     },
     "saucydog": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     },
     "orangespinycrab": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 3,
       "message": ""
     },
     "alstake": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     },
     "cutiestreet": {
       "ok": true,
-      "checkedAt": "2026-12-12T23:54:44.000Z",
+      "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
     }
@@ -92,6 +92,19 @@
       "venue": "新潟 上越EARTH",
       "detail": "",
       "url": "https://alstake.com/live"
+    },
+    {
+      "id": "afc1c981f6e4",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "CUTIE STREET 大特典会 in 大阪",
+      "date": "2026-12-06",
+      "endDate": "",
+      "time": "",
+      "venue": "インテックス大阪 3号館",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "1c4d402678b2",
@@ -169,6 +182,19 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "886cce9ecccb",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "キミはもっと＝LOVEを愛せるか!!!",
+      "date": "2026-12-08",
+      "endDate": "",
+      "time": "24:45〜",
+      "venue": "フジテレビ・FODプレミアム",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/11689",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "421c5687c06f",
       "artistId": "higedan",
       "type": "event",
@@ -191,6 +217,19 @@
       "venue": "郡山 HIPSHOT JAPAN",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
+    },
+    {
+      "id": "268a2361cecb",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "MUSIC ON! TV",
+      "date": "2026-12-09",
+      "endDate": "",
+      "time": "",
+      "venue": "MUSIC ON! TV",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "dfdc9aef371b",
@@ -414,6 +453,32 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "0f83f732e1d5",
+      "artistId": "equallove",
+      "type": "radio",
+      "title": "＝LOVE 齋藤樹愛羅・≠ME 櫻井ももの ♡べり〜ぴ〜ち♡さんで〜♡",
+      "date": "2026-12-13",
+      "endDate": "",
+      "time": "21:00-21:30",
+      "venue": "文化放送",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/11193",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "230a8c15f4b8",
+      "artistId": "equallove",
+      "type": "radio",
+      "title": "＝LOVE大場花菜の「はなまる！」",
+      "date": "2026-12-13",
+      "endDate": "",
+      "time": "25:00-25:30",
+      "venue": "FM NACK5",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12311",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "2185e016a513",
       "artistId": "higedan",
       "type": "radio",
@@ -499,6 +564,45 @@
       "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc"
     },
     {
+      "id": "51ffca153fbe",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "EX大衆 1・2月合併号",
+      "date": "2026-12-15",
+      "endDate": "",
+      "time": "",
+      "venue": "双葉社",
+      "detail": "大場花菜",
+      "url": "https://equal-love.jp/schedule/detail/12526",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "b0fc2543e8e8",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "古澤里紗 生誕オンライン特典会",
+      "date": "2026-12-15",
+      "endDate": "",
+      "time": "",
+      "venue": "オンライン",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "910cb1df0ffb",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "テレビ朝日『ドリームエンタ』",
+      "date": "2026-12-15",
+      "endDate": "",
+      "time": "",
+      "venue": "テレビ朝日",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "6a622852daf5",
       "artistId": "backnumber",
       "type": "event",
@@ -534,6 +638,58 @@
       "detail": "メンバー全員で「透明カラオケBOX 年間王者決定戦」にサプライズ登場。川本笑瑠・古澤里紗・梅田みゆがスタジオ出演",
       "url": "https://cutiestreet.asobisystem.com/news/detail/99248",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "ed55865b53c6",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "S Cawaii! 2027年2月号",
+      "date": "2026-12-17",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "音嶋莉沙",
+      "url": "https://equal-love.jp/schedule/detail/10700",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "cd6c2492dd43",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "CUTIE STREET クリスマス オンライン特典会",
+      "date": "2026-12-17",
+      "endDate": "",
+      "time": "",
+      "venue": "オンライン",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "0f91c561fc89",
+      "artistId": "cutiestreet",
+      "type": "other",
+      "title": "『LARME 071 Winter2027』",
+      "date": "2026-12-17",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "d747a109deb7",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "TBSテレビ『ラヴィット！』",
+      "date": "2026-12-17",
+      "endDate": "",
+      "time": "",
+      "venue": "TBS",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "c0c2817f1188",
@@ -610,6 +766,19 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "ab6550258baa",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～",
+      "date": "2026-12-19",
+      "endDate": "",
+      "time": "27:00〜27:30",
+      "venue": "テレビ朝日",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/10689",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "7ec047ede09b",
       "artistId": "higedan",
       "type": "radio",
@@ -634,6 +803,45 @@
       "url": "https://equal-love.jp/schedule"
     },
     {
+      "id": "1d7473af893b",
+      "artistId": "higedan",
+      "type": "radio",
+      "title": "FM802 ROCK KIDS 802 OCHIKEN Goes ON!!",
+      "date": "2026-12-21",
+      "endDate": "",
+      "time": "21:00〜23:48",
+      "venue": "FM802",
+      "detail": "出演: 藤原聡 / 松浦匡希",
+      "url": "https://higedan.com/news/10/?range=future_event_end_time&sort=asc",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "46ad6c2bb460",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "CDTVライブ！ライブ！クリスマス年間ランキングFes.",
+      "date": "2026-12-21",
+      "endDate": "",
+      "time": "18:00〜22:00",
+      "venue": "TBS系",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12555",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "2fe220f0b8ed",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "TBSテレビ『CDTV ライブ！ライブ！クリスマス年間ランキングFes.』",
+      "date": "2026-12-21",
+      "endDate": "",
+      "time": "18:00〜22:00",
+      "venue": "TBS",
+      "detail": "「キュートなキューたい」を披露",
+      "url": "https://cutiestreet.asobisystem.com/news/detail/99590",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "256b758b4ea4",
       "artistId": "equallove",
       "type": "other",
@@ -644,6 +852,45 @@
       "venue": "小学館",
       "detail": "雑誌掲載:＝LOVE",
       "url": "https://equal-love.jp/schedule"
+    },
+    {
+      "id": "6683b56d84da",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "FLASH",
+      "date": "2026-12-22",
+      "endDate": "",
+      "time": "",
+      "venue": "光文社",
+      "detail": "瀧脇笙古(相川七瀬さんとの対談【後編】)",
+      "url": "https://equal-love.jp/schedule/detail/12513",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "340c9298a376",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "佐野愛花 生誕オンライン特典会",
+      "date": "2026-12-22",
+      "endDate": "",
+      "time": "",
+      "venue": "オンライン",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "6227e0752b91",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "板倉可奈 生誕オンライン特典会",
+      "date": "2026-12-22",
+      "endDate": "",
+      "time": "",
+      "venue": "オンライン",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "a1e3c30bf450",
@@ -732,6 +979,19 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "8d473b087244",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "ぐるぐるナインティナイン年末SP",
+      "date": "2026-12-24",
+      "endDate": "",
+      "time": "18:30〜23:00",
+      "venue": "日本テレビ系",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12562",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "5b3113e8b268",
       "artistId": "backnumber",
       "type": "tv",
@@ -750,10 +1010,10 @@
       "title": "MUSIC STATION SUPER LIVE 2026",
       "date": "2026-12-25",
       "endDate": "",
-      "time": "",
+      "time": "16:30〜23:10",
       "venue": "テレビ朝日系",
       "detail": "出演:＝LOVE",
-      "url": "https://equal-love.jp/schedule"
+      "url": "https://equal-love.jp/news/detail/12558"
     },
     {
       "id": "a7369635c346",
@@ -793,6 +1053,32 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "4fbd5aa51ac1",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "おはよう日本",
+      "date": "2026-12-25",
+      "endDate": "",
+      "time": "5:00〜",
+      "venue": "NHK総合",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12571",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "8781fdd1a219",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "とっておきのクリスマスプレゼント！GIFT ～Girls Idol Festival Tokyo～ ダイジェスト",
+      "date": "2026-12-25",
+      "endDate": "",
+      "time": "24:40〜",
+      "venue": "テレビ朝日(関東地区のみ)",
+      "detail": "",
+      "url": "https://equal-love.jp/news/detail/12574",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "d45eaebd9335",
       "artistId": "humpback",
       "type": "live",
@@ -803,6 +1089,19 @@
       "venue": "インテックス大阪",
       "detail": "",
       "url": "https://humpback.jp/contents/live"
+    },
+    {
+      "id": "300d5bd836ca",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "アイ=ラブ！げーみんぐ ～○○さんがオンラインになりました～",
+      "date": "2026-12-26",
+      "endDate": "",
+      "time": "12:00〜",
+      "venue": "TELASA",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12556",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "1e542e3c3885",
@@ -879,6 +1178,19 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "64dbb44302f1",
+      "artistId": "cutiestreet",
+      "type": "tv",
+      "title": "日本テレビ『発表！今年イチバン聴いた歌〜年間ミュージックアワード 2026〜』",
+      "date": "2026-12-28",
+      "endDate": "",
+      "time": "",
+      "venue": "日本テレビ",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "568750766c54",
       "artistId": "saucydog",
       "type": "live",
@@ -923,10 +1235,10 @@
       "title": "第77回NHK紅白歌合戦",
       "date": "2026-12-31",
       "endDate": "",
-      "time": "",
+      "time": "19:20〜23:45",
       "venue": "NHK",
-      "detail": "出演:＝LOVE",
-      "url": "https://equal-love.jp/schedule"
+      "detail": "初出場。『とくべチュ、して』を披露",
+      "url": "https://equal-love.jp/news/detail/12572"
     },
     {
       "id": "50aa4e2cdb1f",
@@ -954,6 +1266,32 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "c738ffce7720",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "芸能人格付けチェック！2027お正月スペシャル",
+      "date": "2027-01-01",
+      "endDate": "",
+      "time": "17:00〜21:00",
+      "venue": "ABCテレビ・テレビ朝日系",
+      "detail": "大谷映美里、齋藤樹愛羅、佐々木舞香、髙松瞳、野口衣織、山本杏奈",
+      "url": "https://equal-love.jp/schedule/detail/12534",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "c732d7b04ace",
+      "artistId": "equallove",
+      "type": "tv",
+      "title": "さんまのまんま 43年目突入！大新年会SP",
+      "date": "2027-01-02",
+      "endDate": "",
+      "time": "15:40〜18:25",
+      "venue": "カンテレ・フジテレビ系",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12564",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "06ab5f935eea",
       "artistId": "equallove",
       "type": "other",
@@ -967,6 +1305,19 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "0b35e678bc10",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "＝LOVE in TOKYO DOME開催記念 三井アウトレットパーク・ららぽーとコラボレーション",
+      "date": "2027-01-08",
+      "endDate": "2027-01-20",
+      "time": "",
+      "venue": "三井アウトレットパーク 全国14施設・ららぽーと4施設ほか",
+      "detail": "",
+      "url": "https://equal-love.jp/news/detail/12569",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "09211ae37b56",
       "artistId": "cutiestreet",
       "type": "event",
@@ -978,6 +1329,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/47476",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "ea29d6976ffb",
+      "artistId": "alstake",
+      "type": "live",
+      "title": "BRONZE presents \"THE BRONZE EXPERIENCE\"",
+      "date": "2027-01-09",
+      "endDate": "",
+      "time": "OPEN 12:00 / START 12:30",
+      "venue": "大阪 心斎橋BRONZE & ANIMA",
+      "detail": "",
+      "url": "https://alstake.com/live",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "ad5d4b180933",
@@ -1003,6 +1367,19 @@
       "detail": "出演:FRUITS ZIPPER / CANDY TUNE / SWEET STEADY / CUTIE STREET / MORE STAR ほか",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/47607",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "395249861f6f",
+      "artistId": "equallove",
+      "type": "event",
+      "title": "TVアニメ『ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ』キャスト舞台挨拶付き先行上映会",
+      "date": "2027-01-10",
+      "endDate": "",
+      "time": "1部 開場11:00 / 開演11:30、2部 開場13:30 / 開演14:00(予定)",
+      "venue": "ユナイテッド・シネマアクアシティお台場",
+      "detail": "野口衣織",
+      "url": "https://equal-love.jp/schedule/detail/12390",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "fc3da320c064",
@@ -1080,6 +1457,19 @@
       "url": "https://equal-love.jp/feature/specialsite_tokyodomeconcert"
     },
     {
+      "id": "034337f0fad2",
+      "artistId": "backnumber",
+      "type": "tv",
+      "title": "今年の主役！BEST ARTIST COLLECTION: back number(リピート放送)",
+      "date": "2027-01-19",
+      "endDate": "",
+      "time": "",
+      "venue": "MTV",
+      "detail": "",
+      "url": "https://backnumber.info/news/detail/400373",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "5f989ff7f4b9",
       "artistId": "equallove",
       "type": "live",
@@ -1102,6 +1492,19 @@
       "venue": "大阪 心斎橋BRONZE",
       "detail": "",
       "url": "https://alstake.com/live"
+    },
+    {
+      "id": "1598768b1fad",
+      "artistId": "equallove",
+      "type": "other",
+      "title": "Netflixシリーズ「フジヤマBOY」配信開始",
+      "date": "2027-01-21",
+      "endDate": "",
+      "time": "",
+      "venue": "Netflix",
+      "detail": "大谷映美里(小雪役)",
+      "url": "https://equal-love.jp/schedule/detail/12549",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "6cb9434e9d3b",
@@ -1250,6 +1653,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/46315",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "40e63243ab76",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "FUKUOKA MUSIC FES.2027 supported by Trunk",
+      "date": "2027-01-31",
+      "endDate": "",
+      "time": "",
+      "venue": "みずほPayPayドーム福岡",
+      "detail": "",
+      "url": "https://saucydog.jp/news/5/?range=future_event_end_time&sort=asc",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "9a21c3cf0380",
@@ -1444,6 +1860,32 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "96a1d12baf10",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "第44回 マイナビ 東京ガールズコレクション 2027 SPRING/SUMMER",
+      "date": "2027-03-06",
+      "endDate": "",
+      "time": "開場 12:00 / 開演 14:00",
+      "venue": "国立代々木競技場 第一体育館",
+      "detail": "KAWAII LAB. 5グループで出演",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48783",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "2dcd6d18516d",
+      "artistId": "cutiestreet",
+      "type": "event",
+      "title": "第5回 IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC",
+      "date": "2027-03-07",
+      "endDate": "",
+      "time": "OPEN 11:00 / START 12:00",
+      "venue": "国立代々木競技場 第一体育館",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48719",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "5309bcdf6676",
       "artistId": "cutiestreet",
       "type": "live",
@@ -1455,6 +1897,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/43881",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "e4a1b14ac8f7",
+      "artistId": "orangespinycrab",
+      "type": "live",
+      "title": "15周年企画「ザ・ベスト20 THE FINAL」",
+      "date": "2027-03-09",
+      "endDate": "",
+      "time": "",
+      "venue": "恵比寿 LIQUIDROOM",
+      "detail": "セットリストはチケット購入時のリクエスト曲から決定",
+      "url": "https://orangespinycrab.com/live/",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "2a695184d5c3",
@@ -1481,6 +1936,19 @@
       "detail": "ワンマンツアー",
       "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "8ca7de11a880",
+      "artistId": "saucydog",
+      "type": "live",
+      "title": "SCHOOL OF LOCK! presents LIVE UNLOCK! 2027 supported by MIZUHO",
+      "date": "2027-03-12",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00(予定)",
+      "venue": "SGCホール有明",
+      "detail": "Saucy Dog / Chevon(2マン)",
+      "url": "https://saucydog.jp/news/detail/2275",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "59c6b174b4da",
@@ -1600,6 +2068,19 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
+      "id": "4e6e578c0b52",
+      "artistId": "equallove",
+      "type": "live",
+      "title": "シャインポスト ひまわりシンフォニー feat. ゆらゆらシスターズ Virtual LIVE 2027 “Another Journey”",
+      "date": "2027-03-24",
+      "endDate": "",
+      "time": "",
+      "venue": "Zepp DiverCity(東京・お台場)",
+      "detail": "齋藤樹愛羅(広瀬実唯菜cvとしてゲスト出演)",
+      "url": "https://equal-love.jp/schedule/detail/11945",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "1cd9f1a3aa41",
       "artistId": "orangespinycrab",
       "type": "live",
@@ -1623,6 +2104,19 @@
       "detail": "終演予定20:00。出演者は後日発表",
       "url": "https://humpback.jp/contents/1129909",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "92d3288dba53",
+      "artistId": "equallove",
+      "type": "live",
+      "title": "CDTVライブ！ライブ！春の大感謝祭2027",
+      "date": "2027-03-27",
+      "endDate": "",
+      "time": "OPEN 16:30 / START 18:00",
+      "venue": "Kアリーナ横浜",
+      "detail": "",
+      "url": "https://equal-love.jp/schedule/detail/12553",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "c201ce1c22cd",
@@ -1909,6 +2403,19 @@
       "detail": "ワンマンツアー",
       "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "4114cecc1623",
+      "artistId": "cutiestreet",
+      "type": "live",
+      "title": "JAPAN JAM 2027",
+      "date": "2027-05-01",
+      "endDate": "",
+      "time": "",
+      "venue": "千葉市蘇我スポーツ公園",
+      "detail": "",
+      "url": "https://cutiestreet.asobisystem.com/live_information/detail/48842",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
       "id": "c496aa7c4988",
@@ -2736,6 +3243,110 @@
   ],
   "tickets": [
     {
+      "id": "9d25e1579238",
+      "artistId": "cutiestreet",
+      "name": "FC有料会員先行",
+      "target": "桜庭遥花 生誕祭 2027(2027/1/29 SGCホール有明)",
+      "start": "2026-11-20",
+      "startTime": "12:00",
+      "end": "2026-11-29",
+      "endTime": "23:59",
+      "detail": "FC有料会員限定(抽選)",
+      "url": "https://cutiestreet.asobisystem.com/news/detail/96701",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "4cfa69da56e2",
+      "artistId": "alstake",
+      "name": "最速抽選受付(クレジットカード決済限定)",
+      "target": "「君の人生のこれまでとこれからの違いツアー」(2027/3〜6月)",
+      "start": "2026-11-22",
+      "startTime": "20:00",
+      "end": "2026-11-29",
+      "endTime": "23:59",
+      "detail": "",
+      "url": "https://alstake.com/news/124620a3-f3ee-4ec9-bdd9-5fd950cab8bd",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "b8dc79edfce4",
+      "artistId": "humpback",
+      "name": "ハンプバック道場 最速先行",
+      "target": "Hump Back pre. “ACHATTERS 2027”(2027/3/27・3/28 大阪城音楽堂)",
+      "start": "2026-11-23",
+      "startTime": "19:00",
+      "end": "2026-12-03",
+      "endTime": "23:59",
+      "detail": "応募者・同行者ともにハンプバック道場門下生(FC)限定。抽選制",
+      "url": "https://humpback.jp/contents/1129528",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "ceb64c5ee3e5",
+      "artistId": "humpback",
+      "name": "オフィシャル一次先行",
+      "target": "Hump Back pre. “ACHATTERS 2027”(2027/3/27・3/28 大阪城音楽堂)",
+      "start": "2026-11-23",
+      "startTime": "19:00",
+      "end": "2026-12-03",
+      "endTime": "23:59",
+      "detail": "抽選制",
+      "url": "https://humpback.jp/contents/1129528",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "04aaf3cb418f",
+      "artistId": "backnumber",
+      "name": "FC会員様限定受付(抽選制)",
+      "target": "fanclub tour 2027 “one room party vol.8”",
+      "start": "2026-11-24",
+      "startTime": "18:00",
+      "end": "2026-12-04",
+      "endTime": "18:59",
+      "detail": "FC会員限定",
+      "url": "https://backnumber.info/news/detail/400374",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "3384e92f72a0",
+      "artistId": "cutiestreet",
+      "name": "FC有料会員先行",
+      "target": "KAWAII LAB. COLLECTION SHIZUOKA 2027 produced by TGC(2027/1/10 ツインメッセ静岡)",
+      "start": "2026-11-26",
+      "startTime": "10:00",
+      "end": "2026-11-29",
+      "endTime": "",
+      "detail": "FC有料会員限定(抽選)",
+      "url": "https://cutiestreet.asobisystem.com/news/detail/96506",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "d5cfab1321b3",
+      "artistId": "saucydog",
+      "name": "サウシードッグオーナーズ チケット先行",
+      "target": "GENERATIONS TWO MAN LIVE 2027 \"OFF WE GO!!\"(2027/3/16 Zepp Haneda)",
+      "start": "2026-11-30",
+      "startTime": "15:00",
+      "end": "2026-12-06",
+      "endTime": "23:00",
+      "detail": "FC会員向け",
+      "url": "https://saucydog.jp/news/9/",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "e78b50464318",
+      "artistId": "cutiestreet",
+      "name": "FC有料会員先行",
+      "target": "GENERATIONS TWO MAN LIVE 2027 “OFF WE GO!!”(2027/3/17 Zepp Haneda)",
+      "start": "2026-11-30",
+      "startTime": "15:00",
+      "end": "2026-12-06",
+      "endTime": "23:00",
+      "detail": "FC有料会員限定(抽選)",
+      "url": "https://cutiestreet.asobisystem.com/news/detail/95754",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
       "id": "05773213c1ef",
       "artistId": "saucydog",
       "name": "FC1次先行(series3)",
@@ -2812,6 +3423,45 @@
       "detail": "サウシードッグオーナーズ会員対象。1人2枚まで申し込み可能",
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "6a7a5e2a2481",
+      "artistId": "humpback",
+      "name": "オフィシャル二次先行(抽選)",
+      "target": "Hump Back pre. “ACHATTERS 2027”(2027/3/27・3/28 大阪城音楽堂)",
+      "start": "2026-12-14",
+      "startTime": "21:00",
+      "end": "2026-12-28",
+      "endTime": "23:59",
+      "detail": "抽選制。1公演につき4枚まで",
+      "url": "https://humpback.jp/contents/1138364",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "012265987d98",
+      "artistId": "equallove",
+      "name": "一般先行",
+      "target": "＝LOVE DOME LIVE in NAGOYA「全ては＝LOVE」(2027/2/24・2/25 バンテリンドーム ナゴヤ)",
+      "start": "2026-12-18",
+      "startTime": "18:00",
+      "end": "2027-01-03",
+      "endTime": "23:59",
+      "detail": "",
+      "url": "https://equal-love.jp/news/detail/12568",
+      "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "73a43ac08c6d",
+      "artistId": "orangespinycrab",
+      "name": "オフィシャル先行",
+      "target": "15周年企画「ザ・ベスト20 THE FINAL」(2027/3/9 恵比寿LIQUIDROOM)",
+      "start": "2026-12-19",
+      "startTime": "19:00",
+      "end": "2027-01-11",
+      "endTime": "23:59",
+      "detail": "チケット購入時に好きな曲(2曲)を記入",
+      "url": "https://orangespinycrab.com/",
+      "addedAt": "2026-12-19T23:46:31.000Z"
     }
   ]
 }
