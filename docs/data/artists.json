@@ -9,5 +9,5 @@
   { "id": "alstake", "name": "アルステイク", "url": "https://alstake.com/" },
   { "id": "cutiestreet", "name": "CUTIE STREET", "url": "https://cutiestreet.asobisystem.com/" },
   { "id": "marcy", "name": "マルシィ", "url": "https://marcy-official.com/" },
-  { "id": "superbeaver", "name": "SUPER BEAVER", "url": "https://sp.super-beaver.com/" }
+  { "id": "superbeaver", "name": "SUPER BEAVER", "url": "https://sp.super-beaver.com/", "color": "#c99400" }
 ]
