@@ -35,6 +35,11 @@ Claude APIキーは使わない方針。GitHub Actions の `update-schedule` は
 - CUTIE STREET(cutiestreet.asobisystem.com): スケジュール一覧は今月分しか出ないので、翌月以降は
   `https://cutiestreet.asobisystem.com/live_information/schedule/list/?viewMode=default&year=YYYY&month=MM` を半年先まで読む。
   時間・会場は `live_information/detail/<番号>` に、受付期間は `news/detail/<番号>` のお知らせに書かれている
+- マルシィ(marcy-official.com): CUTIE STREET と同じ仕組み。翌月以降は
+  `https://marcy-official.com/live_information/schedule/list/?viewMode=default&year=YYYY&month=MM` を半年先まで読む。
+  会場は `live_information/detail/<番号>`、ツアー日程・受付期間は `news/detail/<番号>` に書かれている
+- SUPER BEAVER(sp.super-beaver.com): ライブは `https://sp.super-beaver.com/live_information/list/?limit=100&range=future&sort=asc` で全件出る。
+  時間は `live_information/detail/<番号>`。受付期間は `news/detail/<番号>` やツアー特設ページ(`feature/tour....`)、観覧募集は「友の会NEWS」(`news/list/14`)
 
 ## アーティストの追加
 `docs/data/artists.json` に `{ "id", "name", "url" }` を追加。トップから辿れない予定ページは `extraUrls` に入れる。

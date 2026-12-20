@@ -54,9 +54,34 @@
       "checkedAt": "2026-12-19T23:46:31.000Z",
       "pages": 8,
       "message": ""
+    },
+    "marcy": {
+      "ok": true,
+      "checkedAt": "2026-12-20T05:50:00.000Z",
+      "pages": 8,
+      "message": ""
+    },
+    "superbeaver": {
+      "ok": true,
+      "checkedAt": "2026-12-20T05:50:00.000Z",
+      "pages": 8,
+      "message": ""
     }
   },
   "events": [
+    {
+      "id": "ec13e4e7a4c8",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "マルシィ FC TOUR 2026 \"Welcome to Marcy House\" vol.2",
+      "date": "2026-12-03",
+      "endDate": "",
+      "time": "",
+      "venue": "なんばHatch(大阪)",
+      "detail": "",
+      "url": "https://marcy-official.com/live_information/detail/41909",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
     {
       "id": "ed619b38f414",
       "artistId": "equallove",
@@ -391,6 +416,19 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "ce3319b156db",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "結びの夢番地2026",
+      "date": "2026-12-12",
+      "endDate": "",
+      "time": "",
+      "venue": "広島県立ふくやま産業交流館 ビッグ・ローズ(広島)",
+      "detail": "",
+      "url": "https://marcy-official.com/live_information/detail/45697",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "4d8fd92da474",
       "artistId": "saucydog",
       "type": "live",
@@ -692,6 +730,19 @@
       "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
+      "id": "98022f40daa0",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "マルシィ FC TOUR 2026 \"Welcome to Marcy House\" vol.2",
+      "date": "2026-12-17",
+      "endDate": "",
+      "time": "",
+      "venue": "豊洲PIT(東京)",
+      "detail": "",
+      "url": "https://marcy-official.com/live_information/detail/41910",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "c0c2817f1188",
       "artistId": "equallove",
       "type": "other",
@@ -777,6 +828,45 @@
       "detail": "",
       "url": "https://equal-love.jp/schedule/detail/10689",
       "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "aee7aae13726",
+      "artistId": "superbeaver",
+      "type": "event",
+      "title": "HAPPY WINTER 26-27 SUPER BEAVER × TAKESHITA-St.",
+      "date": "2026-12-19",
+      "endDate": "2027-01-11",
+      "time": "",
+      "venue": "原宿竹下通り・コラボ店舗",
+      "detail": "コラボ商品・フォトスポット・デジタルスタンプラリーなど",
+      "url": "https://sp.super-beaver.com/news/detail/100684",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "0504f4013b92",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "MERRY ROCK PARADE 2026",
+      "date": "2026-12-19",
+      "endDate": "",
+      "time": "",
+      "venue": "ポートメッセなごや(愛知)",
+      "detail": "",
+      "url": "https://marcy-official.com/live_information/detail/46584",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "54cfbc18484b",
+      "artistId": "marcy",
+      "type": "event",
+      "title": "Listening Party(FC TOUR vol.2 東京公演セットリスト)",
+      "date": "2026-12-20",
+      "endDate": "",
+      "time": "20:00〜",
+      "venue": "マルシィ公式アプリ",
+      "detail": "",
+      "url": "https://marcy-official.com/news/detail/99172",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "7ec047ede09b",
@@ -1079,6 +1169,19 @@
       "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
+      "id": "f80658be6973",
+      "artistId": "superbeaver",
+      "type": "tv",
+      "title": "テレビ朝日『ミュージックステーション SUPER LIVE 2026』",
+      "date": "2026-12-25",
+      "endDate": "",
+      "time": "",
+      "venue": "",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/news/detail/100685",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "d45eaebd9335",
       "artistId": "humpback",
       "type": "live",
@@ -1104,6 +1207,19 @@
       "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
+      "id": "b9fbad760dc0",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "FM802 ROCK FESTIVAL RADIO CRAZY 2026",
+      "date": "2026-12-26",
+      "endDate": "",
+      "time": "",
+      "venue": "インテックス大阪(大阪)",
+      "detail": "",
+      "url": "https://marcy-official.com/live_information/detail/45696",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "1e542e3c3885",
       "artistId": "saucydog",
       "type": "live",
@@ -1127,6 +1243,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/schedule/list",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "a11a6c76460e",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "COUNTDOWN JAPAN 26/27",
+      "date": "2026-12-27",
+      "endDate": "",
+      "time": "開場 09:30 / 開演 12:00",
+      "venue": "幕張メッセ国際展示場1~11ホール、イベントホール(千葉)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6093",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "923f2f93c7c7",
@@ -1191,6 +1320,19 @@
       "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
+      "id": "2608ab0716fc",
+      "artistId": "marcy",
+      "type": "tv",
+      "title": "日本テレビ『発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～』",
+      "date": "2026-12-28",
+      "endDate": "",
+      "time": "17:30〜22:54",
+      "venue": "",
+      "detail": "生放送",
+      "url": "https://marcy-official.com/news/detail/99968",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "568750766c54",
       "artistId": "saucydog",
       "type": "live",
@@ -1227,6 +1369,19 @@
       "detail": "優秀作品賞を受賞した『恋、はじめました。』を披露",
       "url": "https://equal-love.jp/schedule/detail/12540",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "5bcffc78ff93",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "COUNTDOWN JAPAN 26/27",
+      "date": "2026-12-30",
+      "endDate": "",
+      "time": "",
+      "venue": "幕張メッセ国際展示場1～11ホール・イベントホール(千葉)",
+      "detail": "",
+      "url": "https://marcy-official.com/live_information/detail/46314",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "5d9103fe02bf",
@@ -1445,6 +1600,32 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "fa8984f93e5b",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-01-16",
+      "endDate": "",
+      "time": "開場 16:30 / 開演 18:00",
+      "venue": "Kアリーナ横浜(神奈川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6050",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "b0387234a083",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-01-17",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:00",
+      "venue": "Kアリーナ横浜(神奈川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6051",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "e7b8cba8972a",
       "artistId": "equallove",
       "type": "live",
@@ -1544,6 +1725,19 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "fb3a8152aa1a",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-01-23",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "グランメッセ熊本(熊本)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6052",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "92f35111e5a6",
       "artistId": "alstake",
       "type": "live",
@@ -1554,6 +1748,19 @@
       "venue": "東京 Zepp Haneda",
       "detail": "",
       "url": "https://alstake.com/live"
+    },
+    {
+      "id": "7645e3624b40",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-01-24",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "グランメッセ熊本(熊本)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6053",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "ebc4473a9137",
@@ -1668,6 +1875,19 @@
       "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
+      "id": "24af9a2611b2",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "FUKUOKA MUSIC FES.2027",
+      "date": "2027-01-31",
+      "endDate": "",
+      "time": "",
+      "venue": "みずほPayPayドーム福岡(福岡)",
+      "detail": "",
+      "url": "https://marcy-official.com/live_information/detail/46585",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "9a21c3cf0380",
       "artistId": "alstake",
       "type": "live",
@@ -1719,6 +1939,19 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "4e4bd5c8c756",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-02-13",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "あなぶきアリーナ香川(香川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6054",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "1edc28bb633b",
       "artistId": "cutiestreet",
       "type": "live",
@@ -1730,6 +1963,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/46317",
       "addedAt": "2026-12-07T14:59:44.000Z"
+    },
+    {
+      "id": "90b63e71d464",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-02-14",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "あなぶきアリーナ香川(香川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6055",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "a71e32319367",
@@ -1771,6 +2017,19 @@
       "addedAt": "2026-12-07T14:59:44.000Z"
     },
     {
+      "id": "fea2dc7ba14e",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-02-20",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "和歌山ビッグホエール(和歌山)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6056",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "0b771fbb4030",
       "artistId": "cutiestreet",
       "type": "live",
@@ -1795,6 +2054,19 @@
       "detail": "",
       "url": "https://humpback.jp/contents/1118171",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "6399cfa09440",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-02-21",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "和歌山ビッグホエール(和歌山)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6057",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "238dbbb90856",
@@ -1873,6 +2145,19 @@
       "addedAt": "2026-12-19T23:46:31.000Z"
     },
     {
+      "id": "012a9eaf2409",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-03-06",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "朱鷺メッセ 新潟コンベンションセンター(新潟)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6058",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "2dcd6d18516d",
       "artistId": "cutiestreet",
       "type": "event",
@@ -1884,6 +2169,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/48719",
       "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "67e47f43bcc1",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-03-07",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "朱鷺メッセ 新潟コンベンションセンター(新潟)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6059",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "5309bcdf6676",
@@ -2016,6 +2314,32 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "2a503baded2d",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-03-20",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "三重県営サンアリーナ(三重)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6060",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "787bb0a897c3",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "ツタロックフェス2027",
+      "date": "2027-03-20",
+      "endDate": "2027-03-21",
+      "time": "",
+      "venue": "幕張メッセ国際展示場 1・2・3・4ホール(千葉)",
+      "detail": "3/20・21開催(マルシィの出演日は未発表)",
+      "url": "https://marcy-official.com/news/detail/99628",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "657e32e9e3b3",
       "artistId": "cutiestreet",
       "type": "live",
@@ -2040,6 +2364,19 @@
       "detail": "3/20・3/21開催",
       "url": "https://humpback.jp/contents/1129283",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "3bbf01affbe9",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2026-2027 〜ラクダの人生、ゴーゴーゴー〜",
+      "date": "2027-03-21",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "三重県営サンアリーナ(三重)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6061",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "63e1c3f89841",
@@ -2156,6 +2493,32 @@
       "detail": "Series 1 ライブハウス編1",
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "b7a62d179dac",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダSP at 日本武道館 〜ラクダフロムトウキョウジャパン〜",
+      "date": "2027-03-31",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:30",
+      "venue": "日本武道館(東京)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6091",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "f7785d5da596",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダSP at 日本武道館 〜ラクダフロムトウキョウジャパン〜",
+      "date": "2027-04-01",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:30",
+      "venue": "日本武道館(東京)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6092",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "c789409a087c",
@@ -2288,6 +2651,19 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "bf39ac310b20",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "docomo presents THE MUSIC STADIUM 2027",
+      "date": "2027-04-18",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:30",
+      "venue": "MUFGスタジアム",
+      "detail": "出演は4/18(日)のみ。B’zと共演",
+      "url": "https://sp.super-beaver.com/news/detail/100681",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "f169979188f6",
       "artistId": "saucydog",
       "type": "live",
@@ -2416,6 +2792,19 @@
       "detail": "",
       "url": "https://cutiestreet.asobisystem.com/live_information/detail/48842",
       "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "0ba8f0ce481d",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "JAPAN JAM2027",
+      "date": "2027-05-01",
+      "endDate": "",
+      "time": "",
+      "venue": "千葉市蘇我スポーツ公園(千葉)",
+      "detail": "",
+      "url": "https://marcy-official.com/news/detail/99828",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "c496aa7c4988",
@@ -2907,6 +3296,19 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
+      "id": "28aa771d4b9f",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-09-24",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:30",
+      "venue": "ポートメッセなごや 第1展示館(愛知)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6063",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "89d4ad3c04b3",
       "artistId": "backnumber",
       "type": "live",
@@ -2917,6 +3319,19 @@
       "venue": "Zepp Osaka Bayside",
       "detail": "FC会員(one room gold key)限定ライブ",
       "url": "https://backnumber.info/news/detail/400362"
+    },
+    {
+      "id": "0b47748757f6",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-09-25",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "ポートメッセなごや 第1展示館(愛知)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6064",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "25bc34238c59",
@@ -2956,6 +3371,32 @@
       "detail": "Series 3 ホール編",
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "8d68700b53ce",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-10-02",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:00",
+      "venue": "Kアリーナ横浜(神奈川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6065",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "9e616c656555",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-10-03",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:00",
+      "venue": "Kアリーナ横浜(神奈川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6066",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "363fcdf10f86",
@@ -3059,6 +3500,19 @@
       "addedAt": "2026-12-06T15:44:00.000Z"
     },
     {
+      "id": "fcca33c3c1a7",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-10-23",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:00",
+      "venue": "GMOアリーナさいたま(さいたまスーパーアリーナ)(埼玉)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6067",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "6d309ec6d7a5",
       "artistId": "saucydog",
       "type": "live",
@@ -3070,6 +3524,19 @@
       "detail": "Series 3 ホール編",
       "url": "https://saucydog.jp/feature/tadorutour2027",
       "addedAt": "2026-12-06T15:44:00.000Z"
+    },
+    {
+      "id": "7f76d75427ba",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-10-24",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:00",
+      "venue": "GMOアリーナさいたま(さいたまスーパーアリーナ)(埼玉)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6068",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "265e1781192b",
@@ -3111,6 +3578,58 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "a0cd6df93b3f",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-11-02",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:30",
+      "venue": "静岡エコパアリーナ(静岡)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6069",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "1d5e2dc73867",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "マルシィ ARENA TOUR 2027",
+      "date": "2027-11-02",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "大阪城ホール(大阪)",
+      "detail": "",
+      "url": "https://marcy-official.com/news/detail/99639",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "fd5f7e177954",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-11-03",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "静岡エコパアリーナ(静岡)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6070",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "48b4fadbcf56",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "マルシィ ARENA TOUR 2027",
+      "date": "2027-11-03",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "大阪城ホール(大阪)",
+      "detail": "",
+      "url": "https://marcy-official.com/news/detail/99639",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "e65b9b68c44c",
       "artistId": "backnumber",
       "type": "live",
@@ -3137,6 +3656,32 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "1b20d94b43a6",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-11-20",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "朱鷺メッセ 新潟コンベンションセンター(新潟)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6071",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "cf9038b8c87b",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-11-21",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "朱鷺メッセ 新潟コンベンションセンター(新潟)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6072",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "fed6b5059a81",
       "artistId": "backnumber",
       "type": "live",
@@ -3161,6 +3706,32 @@
       "detail": "FC会員(one room gold key)限定ライブ",
       "url": "https://backnumber.info/news/detail/400362",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "252e7e57974b",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-11-27",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "北海道立総合体育センター 北海きたえーる(北海道)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6073",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "bcb03e4c8611",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-11-28",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "北海道立総合体育センター 北海きたえーる(北海道)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6074",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "2a3ec09e12b5",
@@ -3202,6 +3773,19 @@
       "addedAt": "2026-12-12T23:54:44.000Z"
     },
     {
+      "id": "af3b947ff32e",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-12-11",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:00",
+      "venue": "Kアリーナ横浜(神奈川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6075",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
       "id": "4e009f51292f",
       "artistId": "backnumber",
       "type": "live",
@@ -3213,6 +3797,84 @@
       "detail": "FC会員(one room gold key)限定ライブ",
       "url": "https://backnumber.info/news/detail/400362",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "5031bb29b5d2",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-12-12",
+      "endDate": "",
+      "time": "開場 15:30 / 開演 17:00",
+      "venue": "Kアリーナ横浜(神奈川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6076",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "9d598e724713",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "マルシィ ARENA TOUR 2027",
+      "date": "2027-12-12",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "マリンメッセ福岡A館(福岡)",
+      "detail": "",
+      "url": "https://marcy-official.com/news/detail/99639",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "0672023e449d",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "マルシィ ARENA TOUR 2027",
+      "date": "2027-12-17",
+      "endDate": "",
+      "time": "開場 18:00 / 開演 19:00",
+      "venue": "国立代々木競技場 第一体育館(東京)",
+      "detail": "",
+      "url": "https://marcy-official.com/news/detail/99639",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "9205f45a512f",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-12-18",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "GLION ARENA KOBE(兵庫)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6077",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "06f96173a6ee",
+      "artistId": "marcy",
+      "type": "live",
+      "title": "マルシィ ARENA TOUR 2027",
+      "date": "2027-12-18",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "国立代々木競技場 第一体育館(東京)",
+      "detail": "",
+      "url": "https://marcy-official.com/news/detail/99639",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "188703541ada",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2027-12-19",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "GLION ARENA KOBE(兵庫)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6078",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     },
     {
       "id": "315eb2750e9a",
@@ -3239,6 +3901,162 @@
       "detail": "FC会員(one room gold key)限定ライブ",
       "url": "https://backnumber.info/news/detail/400362",
       "addedAt": "2026-12-12T23:54:44.000Z"
+    },
+    {
+      "id": "2dc5000932e4",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-01-12",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:30",
+      "venue": "大阪城ホール(大阪)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6079",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "6609985799e7",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-01-13",
+      "endDate": "",
+      "time": "開場 17:30 / 開演 18:30",
+      "venue": "大阪城ホール(大阪)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6080",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "fcda5b872157",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-01-29",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "マリンメッセ福岡A館(福岡)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6081",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "514f380fef79",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-01-30",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "マリンメッセ福岡A館(福岡)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6082",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "99382e1ac3e2",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-02-19",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "広島グリーンアリーナ(広島)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6083",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "56f614aeab5f",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-02-20",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "広島グリーンアリーナ(広島)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6084",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "bd0a9104167c",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-02-26",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "あなぶきアリーナ香川(香川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6085",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "8bd6ff33cc32",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-02-27",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "あなぶきアリーナ香川(香川)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6086",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "7ffe4dbcf34c",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-03-04",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "宮城セキスイハイムスーパーアリーナ(宮城)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6087",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "427b98f80d5f",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-03-05",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "宮城セキスイハイムスーパーアリーナ(宮城)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6088",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "2ceebc07dd03",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-03-18",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "大阪城ホール(大阪)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6089",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "654a1a72b899",
+      "artistId": "superbeaver",
+      "type": "live",
+      "title": "都会のラクダ TOUR 2027-2028 〜ラクダムーンと、サンサンサンライズ〜",
+      "date": "2028-03-19",
+      "endDate": "",
+      "time": "開場 16:00 / 開演 17:00",
+      "venue": "大阪城ホール(大阪)",
+      "detail": "",
+      "url": "https://sp.super-beaver.com/live_information/detail/6090",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     }
   ],
   "tickets": [
@@ -3462,6 +4280,45 @@
       "detail": "チケット購入時に好きな曲(2曲)を記入",
       "url": "https://orangespinycrab.com/",
       "addedAt": "2026-12-19T23:46:31.000Z"
+    },
+    {
+      "id": "3cb482e1e0c3",
+      "artistId": "marcy",
+      "name": "FC最速先行",
+      "target": "マルシィ ARENA TOUR 2027(2027/11〜12 大阪・福岡・東京 5公演)",
+      "start": "2026-12-17",
+      "startTime": "21:00",
+      "end": "2027-01-04",
+      "endTime": "23:59",
+      "detail": "Marcy House 年額コース会員限定",
+      "url": "https://marcy-official.com/news/detail/99639",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "1f41bac95320",
+      "artistId": "superbeaver",
+      "name": "友の会会員先行(抽選)",
+      "target": "docomo presents THE MUSIC STADIUM 2027(2027/4/18 MUFGスタジアム)",
+      "start": "2026-12-11",
+      "startTime": "18:00",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "detail": "SUPER BEAVER友の会会員+d ticket登録が必要",
+      "url": "https://sp.super-beaver.com/news/detail/100682",
+      "addedAt": "2026-12-20T05:50:00.000Z"
+    },
+    {
+      "id": "bd5fa99d5632",
+      "artistId": "superbeaver",
+      "name": "観覧募集",
+      "target": "ミュージックステーション SUPER LIVE 2026(12/25 生放送)",
+      "start": "2026-12-18",
+      "startTime": "",
+      "end": "2026-12-20",
+      "endTime": "23:59",
+      "detail": "友の会会員限定・18歳以上",
+      "url": "https://sp.super-beaver.com/news/detail/100685",
+      "addedAt": "2026-12-20T05:50:00.000Z"
     }
   ]
 }
